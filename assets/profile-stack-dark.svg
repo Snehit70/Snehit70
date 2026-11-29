@@ -60,13 +60,13 @@
 <clipPath id="lc"><rect x="28" y="236" width="824" height="10" rx="5"/></clipPath><g clip-path="url(#lc)"><g class="grow" style="animation-delay:500ms">
 <rect x="28.0" y="236" width="464.4" height="10" fill="#3178c6"/>
 <rect x="494.4" y="236" width="49.7" height="10" fill="#f1e05a"/>
-<rect x="546.2" y="236" width="44.7" height="10" fill="#3572A5"/>
-<rect x="592.9" y="236" width="44.6" height="10" fill="#A97BFF"/>
-<rect x="639.5" y="236" width="44.5" height="10" fill="#00B4AB"/>
-<rect x="686.0" y="236" width="26.8" height="10" fill="#41b883"/>
+<rect x="546.1" y="236" width="44.7" height="10" fill="#3572A5"/>
+<rect x="592.8" y="236" width="44.6" height="10" fill="#A97BFF"/>
+<rect x="639.4" y="236" width="44.5" height="10" fill="#00B4AB"/>
+<rect x="685.9" y="236" width="26.8" height="10" fill="#41b883"/>
 <rect x="714.7" y="236" width="24.7" height="10" fill="#663399"/>
 <rect x="741.4" y="236" width="19.3" height="10" fill="#000080"/>
-<rect x="762.8" y="236" width="87.2" height="10" fill="#4d545d"/>
+<rect x="762.7" y="236" width="87.3" height="10" fill="#4d545d"/>
 </g></g>
 <g class="show" style="animation-delay:600ms">
 <circle cx="33.0" cy="272" r="5" fill="#3178c6"/>

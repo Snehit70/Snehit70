@@ -1,12 +1,48 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "windowDays": 365,
   "repos": [
+    {
+      "name": "tds-maze-final",
+      "description": "",
+      "url": "https://github.com/Snehit70/tds-maze-final",
+      "pushedAt": "2026-11-29T07:46:27Z",
+      "isPrivate": false,
+      "primaryLanguage": "HTML",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 166,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        }
+      ]
+    },
+    {
+      "name": "tds-maze-r2",
+      "description": "",
+      "url": "https://github.com/Snehit70/tds-maze-r2",
+      "pushedAt": "2026-11-29T05:54:05Z",
+      "isPrivate": false,
+      "primaryLanguage": "HTML",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 1135,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        }
+      ]
+    },
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-11-28T05:08:02Z",
+      "pushedAt": "2026-11-29T04:07:24Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -37,6 +73,24 @@
           "node": {
             "name": "CSS",
             "color": "#663399"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Snehit70",
+      "description": "My GitHub profile README",
+      "url": "https://github.com/Snehit70/Snehit70",
+      "pushedAt": "2026-11-28T08:19:02Z",
+      "isPrivate": false,
+      "primaryLanguage": "Python",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 52132,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
           }
         }
       ]
@@ -76,24 +130,6 @@
           "node": {
             "name": "Shell",
             "color": "#89e051"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Snehit70",
-      "description": "My GitHub profile README",
-      "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-11-27T08:58:29Z",
-      "isPrivate": false,
-      "primaryLanguage": "Python",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 52132,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
           }
         }
       ]
@@ -1739,8 +1775,8 @@
       ]
     }
   ],
-  "reposAnalyzed": 42,
-  "reposPublic": 32,
+  "reposAnalyzed": 44,
+  "reposPublic": 34,
   "reposPrivate": 18,
   "biggestDay": {
     "date": "2026-01-22",
@@ -1749,7 +1785,7 @@
   "burstDays": 37,
   "burstThreshold": 43.0,
   "longestGap": 10,
-  "meanGapDays": 1.0614035087719298,
+  "meanGapDays": 1.0612244897959184,
   "hourDistribution": [
     91,
     37,
@@ -1760,11 +1796,11 @@
     142,
     170,
     263,
-    363,
+    364,
     463,
-    458,
+    465,
     541,
-    427,
+    431,
     390,
     367,
     303,
@@ -1779,18 +1815,17 @@
   "peakHour": 12,
   "hourBuckets": {
     "night (00\u201306)": 179,
-    "morning (06\u201312)": 1859,
-    "afternoon (12\u201318)": 2320,
+    "morning (06\u201312)": 1867,
+    "afternoon (12\u201318)": 2324,
     "evening (18\u201324)": 1519
   },
-  "additionsPct": 78.96650931469658,
-  "avgCommitSize": 415.8928024502297,
+  "additionsPct": 78.96684054413419,
+  "avgCommitSize": 415.0534895568008,
   "prActiveWeeks": 50,
   "prThis4w": 60,
   "prPrev4w": 35,
   "prTrendPct": 71.42857142857143,
   "daily": {
-    "2025-11-29": 0,
     "2025-11-30": 2,
     "2025-12-01": 4,
     "2025-12-02": 43,
@@ -2154,19 +2189,20 @@
     "2026-11-25": 1,
     "2026-11-26": 11,
     "2026-11-27": 16,
-    "2026-11-28": 1
+    "2026-11-28": 1,
+    "2026-11-29": 12
   },
-  "activeDaysPct": 93.97260273972603,
-  "commitTotal": 5877,
-  "commitMean": 16.101369863013698,
+  "activeDaysPct": 94.24657534246576,
+  "commitTotal": 5889,
+  "commitMean": 16.134246575342466,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 17.134110787172013,
+  "commitActiveMean": 17.11918604651163,
   "commitMax": 138,
-  "currentStreak": 313,
-  "longestStreak": 313,
-  "additions": 1930101,
-  "deletions": 514101,
+  "currentStreak": 314,
+  "longestStreak": 314,
+  "additions": 1930147,
+  "deletions": 514103,
   "prs": 660,
   "mergedPrs": 634,
   "prMergeRatio": 96.06060606060606,
@@ -2390,24 +2426,24 @@
   ],
   "topWeek": [
     [
-      "pravah",
-      40
-    ],
-    [
       "dhvani",
       15
+    ],
+    [
+      "pravah",
+      9
+    ],
+    [
+      "tds-maze-r2",
+      7
     ],
     [
       "hyprfolio",
       7
     ],
     [
-      "vidyut",
-      1
-    ],
-    [
-      "praxis",
-      1
+      "tds-maze-final",
+      4
     ]
   ],
   "topMonth": [
@@ -2439,7 +2475,7 @@
     ],
     [
       "hyprfolio",
-      503
+      504
     ],
     [
       "pomo",
@@ -2570,12 +2606,20 @@
       10
     ],
     [
+      "tds-maze-r2",
+      7
+    ],
+    [
       ".claude",
       6
     ],
     [
       "textcli",
       5
+    ],
+    [
+      "tds-maze-final",
+      4
     ],
     [
       "kaggle-autocomplete",
@@ -2637,7 +2681,7 @@
     ],
     [
       "HTML",
-      471162
+      472463
     ],
     [
       "Shell",
@@ -2701,13 +2745,13 @@
     ]
   ],
   "languageColors": {
+    "HTML": "#e34c26",
     "Vue": "#41b883",
     "TypeScript": "#3178c6",
-    "HTML": "#e34c26",
     "CSS": "#663399",
+    "Python": "#3572A5",
     "Java": "#b07219",
     "Shell": "#89e051",
-    "Python": "#3572A5",
     "Dart": "#00B4AB",
     "Kotlin": "#A97BFF",
     "JavaScript": "#f1e05a",
@@ -2733,7 +2777,7 @@
     ],
     [
       "Linux / CLI",
-      1237
+      1238
     ],
     [
       "Web Apps",
@@ -2741,7 +2785,7 @@
     ],
     [
       "Other",
-      878
+      889
     ],
     [
       "Mobile",
@@ -2754,8 +2798,8 @@
     16.173076923076923,
     20.307692307692307,
     15.788461538461538,
-    15.471698113207546,
-    14.51923076923077
+    15.76923076923077,
+    14.471698113207546
   ],
   "weekdayActive": [
     49,
@@ -2764,7 +2808,7 @@
     49,
     49,
     48,
-    49
+    50
   ],
   "bestWeekday": 3,
   "quietWeekday": 1,
@@ -2815,20 +2859,20 @@
     ],
     [
       "2026-11-01",
-      291
+      303
     ]
   ],
-  "velocity30d": 293,
-  "velocityPrev30d": 373,
-  "velocityTrendPct": -21.447721179624665,
-  "momentum7d": 64,
+  "velocity30d": 304,
+  "velocityPrev30d": 342,
+  "velocityTrendPct": -11.11111111111111,
+  "momentum7d": 44,
   "momentumScore": 88,
-  "shipping7d": 5,
-  "shipping30d": 10,
-  "focusTop3Pct": 41.160456014973626,
-  "hhi": 0.09508824035487404,
-  "entropy": 4.162434563068441,
-  "entropyNormalized": 0.7719194247514201,
+  "shipping7d": 7,
+  "shipping30d": 12,
+  "focusTop3Pct": 41.09356427237222,
+  "hhi": 0.0947320239625233,
+  "entropy": 4.175944688956932,
+  "entropyNormalized": 0.7649046605330079,
   "punchcard": [
     [
       25,
@@ -2996,11 +3040,11 @@
       28,
       30,
       52,
-      43,
+      44,
       19,
-      53,
+      60,
       51,
-      39,
+      43,
       38,
       28,
       16,
@@ -4360,7 +4404,7 @@
     }
   ],
   "contributions": {
-    "total": 8766,
+    "total": 8775,
     "daily": {
       "2025-11-30": 4,
       "2025-12-01": 10,
@@ -4726,7 +4770,8 @@
       "2026-11-26": 25,
       "2026-11-27": 36,
       "2026-11-28": 1,
-      "2026-11-29": 0
+      "2026-11-29": 14,
+      "2026-11-30": 0
     }
   }
 }
