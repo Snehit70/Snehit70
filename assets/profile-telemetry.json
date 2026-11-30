@@ -1,39 +1,70 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "windowDays": 365,
   "repos": [
     {
-      "name": "tds-maze-final",
-      "description": "",
-      "url": "https://github.com/Snehit70/tds-maze-final",
-      "pushedAt": "2026-11-29T07:46:27Z",
+      "name": "pravah",
+      "description": "Timeline-based task manager with AI agent API support",
+      "url": "https://github.com/Snehit70/pravah",
+      "pushedAt": "2026-11-30T08:05:00Z",
       "isPrivate": false,
-      "primaryLanguage": "HTML",
+      "primaryLanguage": "TypeScript",
       "defaultBranch": "main",
       "languages": [
         {
-          "size": 166,
+          "size": 4723070,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 138178,
+          "node": {
+            "name": "QML",
+            "color": "#44a51c"
+          }
+        },
+        {
+          "size": 81478,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 22178,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 20789,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        },
+        {
+          "size": 18905,
           "node": {
             "name": "HTML",
             "color": "#e34c26"
           }
-        }
-      ]
-    },
-    {
-      "name": "tds-maze-r2",
-      "description": "",
-      "url": "https://github.com/Snehit70/tds-maze-r2",
-      "pushedAt": "2026-11-29T05:54:05Z",
-      "isPrivate": false,
-      "primaryLanguage": "HTML",
-      "defaultBranch": "main",
-      "languages": [
+        },
         {
-          "size": 1135,
+          "size": 16801,
           "node": {
-            "name": "HTML",
-            "color": "#e34c26"
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 5569,
+          "node": {
+            "name": "Kotlin",
+            "color": "#A97BFF"
           }
         }
       ]
@@ -42,7 +73,7 @@
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-11-29T04:07:24Z",
+      "pushedAt": "2026-11-30T04:41:17Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -78,10 +109,28 @@
       ]
     },
     {
+      "name": "tds-maze-final",
+      "description": "",
+      "url": "https://github.com/Snehit70/tds-maze-final",
+      "pushedAt": "2026-11-29T08:15:32Z",
+      "isPrivate": false,
+      "primaryLanguage": "HTML",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 890,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        }
+      ]
+    },
+    {
       "name": "Snehit70",
       "description": "My GitHub profile README",
       "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-11-28T08:19:02Z",
+      "pushedAt": "2026-11-29T07:52:16Z",
       "isPrivate": false,
       "primaryLanguage": "Python",
       "defaultBranch": "main",
@@ -91,6 +140,24 @@
           "node": {
             "name": "Python",
             "color": "#3572A5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "tds-maze-r2",
+      "description": "",
+      "url": "https://github.com/Snehit70/tds-maze-r2",
+      "pushedAt": "2026-11-29T05:54:05Z",
+      "isPrivate": false,
+      "primaryLanguage": "HTML",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 1135,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
           }
         }
       ]
@@ -211,73 +278,6 @@
           "node": {
             "name": "Python",
             "color": "#3572A5"
-          }
-        }
-      ]
-    },
-    {
-      "name": "pravah",
-      "description": "Timeline-based task manager with AI agent API support",
-      "url": "https://github.com/Snehit70/pravah",
-      "pushedAt": "2026-11-26T09:29:32Z",
-      "isPrivate": false,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 4548726,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 138178,
-          "node": {
-            "name": "QML",
-            "color": "#44a51c"
-          }
-        },
-        {
-          "size": 81377,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 22178,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        },
-        {
-          "size": 20789,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
-          }
-        },
-        {
-          "size": 18905,
-          "node": {
-            "name": "HTML",
-            "color": "#e34c26"
-          }
-        },
-        {
-          "size": 16801,
-          "node": {
-            "name": "CSS",
-            "color": "#663399"
-          }
-        },
-        {
-          "size": 5569,
-          "node": {
-            "name": "Kotlin",
-            "color": "#A97BFF"
           }
         }
       ]
@@ -1775,7 +1775,7 @@
       ]
     }
   ],
-  "reposAnalyzed": 44,
+  "reposAnalyzed": 43,
   "reposPublic": 34,
   "reposPrivate": 18,
   "biggestDay": {
@@ -1788,8 +1788,8 @@
   "meanGapDays": 1.0612244897959184,
   "hourDistribution": [
     91,
-    37,
-    8,
+    63,
+    11,
     7,
     18,
     18,
@@ -1797,36 +1797,35 @@
     170,
     263,
     364,
-    463,
+    464,
     465,
     541,
-    431,
+    443,
     390,
     367,
-    303,
-    292,
+    302,
+    291,
     266,
     322,
     249,
     233,
-    280,
+    281,
     169
   ],
   "peakHour": 12,
   "hourBuckets": {
-    "night (00\u201306)": 179,
-    "morning (06\u201312)": 1867,
-    "afternoon (12\u201318)": 2324,
-    "evening (18\u201324)": 1519
+    "night (00\u201306)": 208,
+    "morning (06\u201312)": 1868,
+    "afternoon (12\u201318)": 2334,
+    "evening (18\u201324)": 1520
   },
-  "additionsPct": 78.96684054413419,
-  "avgCommitSize": 415.0534895568008,
-  "prActiveWeeks": 50,
-  "prThis4w": 60,
-  "prPrev4w": 35,
-  "prTrendPct": 71.42857142857143,
+  "additionsPct": 78.76424288864065,
+  "avgCommitSize": 420.12327150084315,
+  "prActiveWeeks": 51,
+  "prThis4w": 58,
+  "prPrev4w": 40,
+  "prTrendPct": 45.0,
   "daily": {
-    "2025-11-30": 2,
     "2025-12-01": 4,
     "2025-12-02": 43,
     "2025-12-03": 39,
@@ -2190,31 +2189,28 @@
     "2026-11-26": 11,
     "2026-11-27": 16,
     "2026-11-28": 1,
-    "2026-11-29": 12
+    "2026-11-29": 16,
+    "2026-11-30": 39
   },
   "activeDaysPct": 94.24657534246576,
-  "commitTotal": 5889,
-  "commitMean": 16.134246575342466,
+  "commitTotal": 5930,
+  "commitMean": 16.246575342465754,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 17.11918604651163,
+  "commitActiveMean": 17.238372093023255,
   "commitMax": 138,
-  "currentStreak": 314,
-  "longestStreak": 314,
-  "additions": 1930147,
-  "deletions": 514103,
-  "prs": 660,
-  "mergedPrs": 634,
-  "prMergeRatio": 96.06060606060606,
-  "prWeeklyMean": 13.2,
-  "prWeeklyMedian": 10.0,
-  "prWeeklyP95": 32.749999999999986,
+  "currentStreak": 315,
+  "longestStreak": 315,
+  "additions": 1962278,
+  "deletions": 529053,
+  "prs": 670,
+  "mergedPrs": 642,
+  "prMergeRatio": 95.82089552238806,
+  "prWeeklyMean": 13.137254901960784,
+  "prWeeklyMedian": 10,
+  "prWeeklyP95": 32.5,
   "prWeeklyMax": 79,
   "prRecent": [
-    [
-      "2025-11-24",
-      0
-    ],
     [
       "2025-12-01",
       0
@@ -2421,21 +2417,21 @@
     ],
     [
       "2026-11-23",
-      25
+      28
+    ],
+    [
+      "2026-11-30",
+      7
     ]
   ],
   "topWeek": [
     [
+      "pravah",
+      48
+    ],
+    [
       "dhvani",
       15
-    ],
-    [
-      "pravah",
-      9
-    ],
-    [
-      "tds-maze-r2",
-      7
     ],
     [
       "hyprfolio",
@@ -2443,13 +2439,17 @@
     ],
     [
       "tds-maze-final",
-      4
+      7
+    ],
+    [
+      "tds-maze-r2",
+      7
     ]
   ],
   "topMonth": [
     [
       "pravah",
-      76
+      115
     ],
     [
       "hyprfolio",
@@ -2471,11 +2471,11 @@
   "topYear": [
     [
       "pravah",
-      1435
+      1474
     ],
     [
       "hyprfolio",
-      504
+      505
     ],
     [
       "pomo",
@@ -2606,6 +2606,10 @@
       10
     ],
     [
+      "tds-maze-final",
+      7
+    ],
+    [
       "tds-maze-r2",
       7
     ],
@@ -2616,10 +2620,6 @@
     [
       "textcli",
       5
-    ],
-    [
-      "tds-maze-final",
-      4
     ],
     [
       "kaggle-autocomplete",
@@ -2634,10 +2634,6 @@
       3
     ],
     [
-      "portfolio",
-      2
-    ],
-    [
       "tds-2026-sep-ga1-portfolio-24f2005206",
       1
     ],
@@ -2649,11 +2645,11 @@
   "languages": [
     [
       "TypeScript",
-      11893766
+      12068110
     ],
     [
       "JavaScript",
-      1319373
+      1319474
     ],
     [
       "Python",
@@ -2681,7 +2677,7 @@
     ],
     [
       "HTML",
-      472463
+      473187
     ],
     [
       "Shell",
@@ -2745,19 +2741,19 @@
     ]
   ],
   "languageColors": {
-    "HTML": "#e34c26",
-    "Vue": "#41b883",
     "TypeScript": "#3178c6",
-    "CSS": "#663399",
-    "Python": "#3572A5",
-    "Java": "#b07219",
-    "Shell": "#89e051",
-    "Dart": "#00B4AB",
-    "Kotlin": "#A97BFF",
+    "QML": "#44a51c",
     "JavaScript": "#f1e05a",
+    "Python": "#3572A5",
+    "Shell": "#89e051",
+    "HTML": "#e34c26",
+    "CSS": "#663399",
+    "Kotlin": "#A97BFF",
+    "Vue": "#41b883",
+    "Java": "#b07219",
+    "Dart": "#00B4AB",
     "Rust": "#dea584",
     "Rhai": "#FBA63B",
-    "QML": "#44a51c",
     "Astro": "#ff5a03",
     "MDX": "#fcb32c",
     "Lua": "#000080",
@@ -2773,19 +2769,19 @@
   "categories": [
     [
       "AI / Voice",
-      2012
+      2051
     ],
     [
       "Linux / CLI",
-      1238
+      1239
     ],
     [
       "Web Apps",
-      1223
+      1221
     ],
     [
       "Other",
-      889
+      892
     ],
     [
       "Mobile",
@@ -2793,22 +2789,22 @@
     ]
   ],
   "weekdayMean": [
-    16.25,
+    16.67924528301887,
     14.211538461538462,
     16.173076923076923,
     20.307692307692307,
     15.788461538461538,
     15.76923076923077,
-    14.471698113207546
+    14.788461538461538
   ],
   "weekdayActive": [
-    49,
+    50,
     50,
     49,
     49,
     49,
     48,
-    50
+    49
   ],
   "bestWeekday": 3,
   "quietWeekday": 1,
@@ -2859,25 +2855,25 @@
     ],
     [
       "2026-11-01",
-      303
+      346
     ]
   ],
-  "velocity30d": 304,
-  "velocityPrev30d": 342,
-  "velocityTrendPct": -11.11111111111111,
-  "momentum7d": 44,
+  "velocity30d": 346,
+  "velocityPrev30d": 338,
+  "velocityTrendPct": 2.366863905325444,
+  "momentum7d": 85,
   "momentumScore": 88,
-  "shipping7d": 7,
+  "shipping7d": 6,
   "shipping30d": 12,
-  "focusTop3Pct": 41.09356427237222,
-  "hhi": 0.0947320239625233,
-  "entropy": 4.175944688956932,
-  "entropyNormalized": 0.7649046605330079,
+  "focusTop3Pct": 41.48397976391231,
+  "hhi": 0.09668237361687364,
+  "entropy": 4.1617011769748204,
+  "entropyNormalized": 0.7669550538182868,
   "punchcard": [
     [
       25,
-      3,
-      1,
+      29,
+      4,
       0,
       0,
       2,
@@ -2885,10 +2881,10 @@
       17,
       18,
       40,
-      37,
+      38,
       40,
       174,
-      64,
+      73,
       39,
       49,
       48,
@@ -3044,16 +3040,16 @@
       19,
       60,
       51,
-      43,
+      46,
       38,
       28,
-      16,
-      29,
+      15,
+      28,
       23,
       56,
       46,
       23,
-      42,
+      43,
       37
     ]
   ],
@@ -4404,9 +4400,8 @@
     }
   ],
   "contributions": {
-    "total": 8775,
+    "total": 8825,
     "daily": {
-      "2025-11-30": 4,
       "2025-12-01": 10,
       "2025-12-02": 86,
       "2025-12-03": 78,
@@ -4770,8 +4765,9 @@
       "2026-11-26": 25,
       "2026-11-27": 36,
       "2026-11-28": 1,
-      "2026-11-29": 14,
-      "2026-11-30": 0
+      "2026-11-29": 23,
+      "2026-11-30": 45,
+      "2026-12-01": 0
     }
   }
 }
