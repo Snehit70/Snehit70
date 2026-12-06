@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "windowDays": 365,
   "repos": [
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-05T04:51:27Z",
+      "pushedAt": "2026-12-06T04:27:48Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -42,55 +42,16 @@
       ]
     },
     {
-      "name": "explainer-shorts",
-      "description": "Pipeline for illustrated build-up explainer shorts",
-      "url": "https://github.com/Snehit70/explainer-shorts",
-      "pushedAt": "2026-12-04T16:41:43Z",
-      "isPrivate": true,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 507313,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 76206,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        },
-        {
-          "size": 28794,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 2953,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
-          }
-        }
-      ]
-    },
-    {
       "name": "pravah",
       "description": "Timeline-based task manager with AI agent API support",
       "url": "https://github.com/Snehit70/pravah",
-      "pushedAt": "2026-12-04T06:18:15Z",
+      "pushedAt": "2026-12-05T15:04:18Z",
       "isPrivate": false,
       "primaryLanguage": "TypeScript",
       "defaultBranch": "main",
       "languages": [
         {
-          "size": 4737260,
+          "size": 5057246,
           "node": {
             "name": "TypeScript",
             "color": "#3178c6"
@@ -104,7 +65,7 @@
           }
         },
         {
-          "size": 81861,
+          "size": 83000,
           "node": {
             "name": "JavaScript",
             "color": "#f1e05a"
@@ -148,10 +109,56 @@
       ]
     },
     {
+      "name": "blog",
+      "description": "",
+      "url": "https://github.com/Snehit70/blog",
+      "pushedAt": "2026-12-05T12:34:29Z",
+      "isPrivate": true,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 242182,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 125197,
+          "node": {
+            "name": "Astro",
+            "color": "#ff5a03"
+          }
+        },
+        {
+          "size": 92004,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 70363,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 16811,
+          "node": {
+            "name": "MDX",
+            "color": "#fcb32c"
+          }
+        }
+      ]
+    },
+    {
       "name": "Snehit70",
       "description": "My GitHub profile README",
       "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-04T01:23:20Z",
+      "pushedAt": "2026-12-05T08:16:28Z",
       "isPrivate": false,
       "primaryLanguage": "Python",
       "defaultBranch": "main",
@@ -161,6 +168,45 @@
           "node": {
             "name": "Python",
             "color": "#3572A5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "explainer-shorts",
+      "description": "Pipeline for illustrated build-up explainer shorts",
+      "url": "https://github.com/Snehit70/explainer-shorts",
+      "pushedAt": "2026-12-04T16:41:43Z",
+      "isPrivate": true,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 507313,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 76206,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 28794,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 2953,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
           }
         }
       ]
@@ -462,52 +508,6 @@
           "node": {
             "name": "Python",
             "color": "#3572A5"
-          }
-        }
-      ]
-    },
-    {
-      "name": "blog",
-      "description": "",
-      "url": "https://github.com/Snehit70/blog",
-      "pushedAt": "2026-11-26T09:12:56Z",
-      "isPrivate": true,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 242182,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 125197,
-          "node": {
-            "name": "Astro",
-            "color": "#ff5a03"
-          }
-        },
-        {
-          "size": 92004,
-          "node": {
-            "name": "CSS",
-            "color": "#663399"
-          }
-        },
-        {
-          "size": 70363,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 16811,
-          "node": {
-            "name": "MDX",
-            "color": "#fcb32c"
           }
         }
       ]
@@ -1856,7 +1856,7 @@
   "burstDays": 36,
   "burstThreshold": 43.0,
   "longestGap": 10,
-  "meanGapDays": 1.055232558139535,
+  "meanGapDays": 1.055072463768116,
   "hourDistribution": [
     94,
     63,
@@ -1867,18 +1867,18 @@
     142,
     170,
     263,
-    356,
+    357,
     463,
     464,
-    535,
-    424,
-    384,
-    361,
+    539,
+    429,
+    394,
+    363,
     301,
     279,
     258,
-    312,
-    258,
+    350,
+    259,
     234,
     283,
     171
@@ -1886,18 +1886,17 @@
   "peakHour": 12,
   "hourBuckets": {
     "night (00\u201306)": 212,
-    "morning (06\u201312)": 1858,
-    "afternoon (12\u201318)": 2284,
-    "evening (18\u201324)": 1516
+    "morning (06\u201312)": 1859,
+    "afternoon (12\u201318)": 2305,
+    "evening (18\u201324)": 1555
   },
-  "additionsPct": 79.28081739379668,
-  "avgCommitSize": 425.56831345826237,
+  "additionsPct": 79.34696091973716,
+  "avgCommitSize": 425.13960546282243,
   "prActiveWeeks": 51,
-  "prThis4w": 81,
+  "prThis4w": 82,
   "prPrev4w": 40,
-  "prTrendPct": 102.49999999999999,
+  "prTrendPct": 105.0,
   "daily": {
-    "2025-12-06": 0,
     "2025-12-07": 11,
     "2025-12-08": 26,
     "2025-12-09": 11,
@@ -2257,29 +2256,30 @@
     "2026-11-28": 1,
     "2026-11-29": 16,
     "2026-11-30": 39,
-    "2026-12-01": 3,
+    "2026-12-01": 24,
     "2026-12-02": 4,
     "2026-12-03": 16,
     "2026-12-04": 24,
-    "2026-12-05": 1
+    "2026-12-05": 40,
+    "2026-12-06": 1
   },
-  "activeDaysPct": 94.52054794520548,
-  "commitTotal": 5870,
-  "commitMean": 16.08219178082192,
+  "activeDaysPct": 94.79452054794521,
+  "commitTotal": 5931,
+  "commitMean": 16.24931506849315,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 17.014492753623188,
+  "commitActiveMean": 17.141618497109828,
   "commitMax": 138,
-  "currentStreak": 320,
-  "longestStreak": 320,
-  "additions": 1980503,
-  "deletions": 517583,
-  "prs": 693,
-  "mergedPrs": 646,
-  "prMergeRatio": 93.21789321789322,
-  "prWeeklyMean": 13.588235294117647,
+  "currentStreak": 321,
+  "longestStreak": 321,
+  "additions": 2000736,
+  "deletions": 520767,
+  "prs": 694,
+  "mergedPrs": 665,
+  "prMergeRatio": 95.82132564841498,
+  "prWeeklyMean": 13.607843137254902,
   "prWeeklyMedian": 10,
-  "prWeeklyP95": 32.5,
+  "prWeeklyP95": 33.0,
   "prWeeklyMax": 79,
   "prRecent": [
     [
@@ -2492,13 +2492,13 @@
     ],
     [
       "2026-11-30",
-      30
+      31
     ]
   ],
   "topWeek": [
     [
       "pravah",
-      41
+      100
     ],
     [
       "explainer-shorts",
@@ -2509,22 +2509,14 @@
       7
     ],
     [
-      "tds-maze-final",
-      7
-    ],
-    [
-      "tds-maze-r2",
-      7
+      "pomo-wrapped-render",
+      4
     ]
   ],
   "topMonth": [
     [
       "pravah",
-      117
-    ],
-    [
-      "hyprfolio",
-      56
+      177
     ],
     [
       "dhvani",
@@ -2535,6 +2527,10 @@
       37
     ],
     [
+      "hyprfolio",
+      30
+    ],
+    [
       "swachh",
       25
     ]
@@ -2542,11 +2538,11 @@
   "topYear": [
     [
       "pravah",
-      1476
+      1536
     ],
     [
       "hyprfolio",
-      510
+      511
     ],
     [
       "pomo",
@@ -2724,11 +2720,11 @@
   "languages": [
     [
       "TypeScript",
-      12589613
+      12909599
     ],
     [
       "JavaScript",
-      1351577
+      1352716
     ],
     [
       "Python",
@@ -2824,18 +2820,18 @@
     "TypeScript": "#3178c6",
     "HTML": "#e34c26",
     "CSS": "#663399",
-    "Python": "#3572A5",
-    "JavaScript": "#f1e05a",
-    "Shell": "#89e051",
     "QML": "#44a51c",
+    "JavaScript": "#f1e05a",
+    "Python": "#3572A5",
+    "Shell": "#89e051",
     "Kotlin": "#A97BFF",
+    "Astro": "#ff5a03",
+    "MDX": "#fcb32c",
     "C++": "#f34b7d",
     "Java": "#b07219",
     "Dart": "#00B4AB",
     "Rust": "#dea584",
     "Rhai": "#FBA63B",
-    "Astro": "#ff5a03",
-    "MDX": "#fcb32c",
     "Lua": "#000080",
     "Go": "#00ADD8",
     "Makefile": "#427819",
@@ -2848,11 +2844,11 @@
   "categories": [
     [
       "AI / Voice",
-      2090
+      2150
     ],
     [
       "Linux / CLI",
-      1244
+      1245
     ],
     [
       "Web Apps",
@@ -2869,12 +2865,12 @@
   ],
   "weekdayMean": [
     16.923076923076923,
-    13.442307692307692,
+    13.846153846153847,
     15.5,
     20.192307692307693,
     16.25,
-    15.49056603773585,
-    14.788461538461538
+    16.53846153846154,
+    14.528301886792454
   ],
   "weekdayActive": [
     49,
@@ -2883,7 +2879,7 @@
     49,
     50,
     49,
-    49
+    50
   ],
   "bestWeekday": 3,
   "quietWeekday": 1,
@@ -2934,20 +2930,20 @@
     ],
     [
       "2026-12-01",
-      48
+      109
     ]
   ],
-  "velocity30d": 336,
-  "velocityPrev30d": 351,
-  "velocityTrendPct": -4.273504273504273,
-  "momentum7d": 103,
+  "velocity30d": 368,
+  "velocityPrev30d": 371,
+  "velocityTrendPct": -0.8086253369272237,
+  "momentum7d": 148,
   "momentumScore": 88,
-  "shipping7d": 6,
+  "shipping7d": 4,
   "shipping30d": 13,
-  "focusTop3Pct": 42.02725724020443,
-  "hhi": 0.09714704456872209,
-  "entropy": 4.192090726256227,
-  "entropyNormalized": 0.763328998923495,
+  "focusTop3Pct": 42.62350362502107,
+  "hhi": 0.10032552457004215,
+  "entropy": 4.169501884650595,
+  "entropyNormalized": 0.7592158441814775,
   "punchcard": [
     [
       25,
@@ -2988,10 +2984,10 @@
       42,
       49,
       60,
-      58,
-      42,
-      23,
-      49,
+      62,
+      47,
+      33,
+      51,
       25,
       30,
       36,
@@ -3099,8 +3095,8 @@
       53,
       34,
       52,
-      44,
-      41,
+      82,
+      42,
       34,
       30,
       37
@@ -3115,7 +3111,7 @@
       28,
       30,
       52,
-      44,
+      45,
       19,
       60,
       51,
@@ -3133,6 +3129,12 @@
     ]
   ],
   "releases": [
+    {
+      "repo": "pravah",
+      "tag": "mobile-v3.0.46",
+      "date": "2026-12-05",
+      "at": "2026-12-05T20:34:18+05:30"
+    },
     {
       "repo": "dhvani",
       "tag": "v0.9.5",
@@ -4479,7 +4481,7 @@
     }
   ],
   "contributions": {
-    "total": 8802,
+    "total": 8868,
     "daily": {
       "2025-12-07": 22,
       "2025-12-08": 52,
@@ -4840,12 +4842,13 @@
       "2026-11-28": 1,
       "2026-11-29": 23,
       "2026-11-30": 47,
-      "2026-12-01": 40,
-      "2026-12-02": 17,
+      "2026-12-01": 64,
+      "2026-12-02": 46,
       "2026-12-03": 18,
-      "2026-12-04": 24,
-      "2026-12-05": 1,
-      "2026-12-06": 0
+      "2026-12-04": 25,
+      "2026-12-05": 13,
+      "2026-12-06": 1,
+      "2026-12-07": 0
     }
   }
 }
