@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "windowDays": 365,
   "repos": [
     {
       "name": "explainer-shorts",
       "description": "Pipeline for illustrated build-up explainer shorts",
       "url": "https://github.com/Snehit70/explainer-shorts",
-      "pushedAt": "2026-12-09T11:39:21Z",
+      "pushedAt": "2026-12-10T14:33:33Z",
       "isPrivate": true,
       "primaryLanguage": "TypeScript",
       "defaultBranch": "main",
       "languages": [
         {
-          "size": 659863,
+          "size": 1101103,
           "node": {
             "name": "TypeScript",
             "color": "#3178c6"
           }
         },
         {
-          "size": 121917,
+          "size": 158054,
           "node": {
             "name": "Python",
             "color": "#3572A5"
@@ -45,7 +45,7 @@
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-09T08:07:59Z",
+      "pushedAt": "2026-12-10T11:42:27Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -81,10 +81,49 @@
       ]
     },
     {
+      "name": "kavach",
+      "description": "One TUI for every package on your laptop: what's outdated, what's vulnerable, and fixing it in place.",
+      "url": "https://github.com/Snehit70/kavach",
+      "pushedAt": "2026-12-10T07:23:59Z",
+      "isPrivate": false,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 407735,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 17210,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 9537,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 2087,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        }
+      ]
+    },
+    {
       "name": "Snehit70",
       "description": "My GitHub profile README",
       "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-08T11:10:29Z",
+      "pushedAt": "2026-12-09T11:54:02Z",
       "isPrivate": false,
       "primaryLanguage": "Python",
       "defaultBranch": "main",
@@ -207,45 +246,6 @@
           "node": {
             "name": "Kotlin",
             "color": "#A97BFF"
-          }
-        }
-      ]
-    },
-    {
-      "name": "kavach",
-      "description": "One TUI for every package on your laptop: what's outdated, what's vulnerable, and fixing it in place.",
-      "url": "https://github.com/Snehit70/kavach",
-      "pushedAt": "2026-12-03T07:25:00Z",
-      "isPrivate": false,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 407735,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 17210,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 9537,
-          "node": {
-            "name": "CSS",
-            "color": "#663399"
-          }
-        },
-        {
-          "size": 2087,
-          "node": {
-            "name": "HTML",
-            "color": "#e34c26"
           }
         }
       ]
@@ -1856,7 +1856,7 @@
   "burstDays": 36,
   "burstThreshold": 43.0,
   "longestGap": 10,
-  "meanGapDays": 1.0521739130434782,
+  "meanGapDays": 1.0520231213872833,
   "hourDistribution": [
     95,
     63,
@@ -1865,20 +1865,20 @@
     18,
     18,
     142,
-    170,
-    262,
-    360,
+    171,
+    264,
+    363,
     462,
-    464,
-    539,
-    432,
-    396,
-    356,
-    295,
-    279,
+    465,
+    543,
+    433,
+    399,
+    359,
+    297,
+    280,
+    260,
+    348,
     257,
-    344,
-    255,
     230,
     276,
     172
@@ -1886,18 +1886,17 @@
   "peakHour": 12,
   "hourBuckets": {
     "night (00\u201306)": 213,
-    "morning (06\u201312)": 1860,
-    "afternoon (12\u201318)": 2297,
-    "evening (18\u201324)": 1534
+    "morning (06\u201312)": 1867,
+    "afternoon (12\u201318)": 2311,
+    "evening (18\u201324)": 1543
   },
-  "additionsPct": 78.2779226630426,
-  "avgCommitSize": 435.3375677506775,
+  "additionsPct": 78.31730128618378,
+  "avgCommitSize": 437.59251769464106,
   "prActiveWeeks": 52,
-  "prThis4w": 75,
+  "prThis4w": 84,
   "prPrev4w": 41,
-  "prTrendPct": 82.92682926829268,
+  "prTrendPct": 104.8780487804878,
   "daily": {
-    "2025-12-10": 0,
     "2025-12-11": 40,
     "2025-12-12": 0,
     "2025-12-13": 0,
@@ -2261,23 +2260,24 @@
     "2026-12-06": 1,
     "2026-12-07": 5,
     "2026-12-08": 9,
-    "2026-12-09": 7
+    "2026-12-09": 8,
+    "2026-12-10": 29
   },
-  "activeDaysPct": 94.79452054794521,
-  "commitTotal": 5904,
-  "commitMean": 16.175342465753424,
+  "activeDaysPct": 95.06849315068493,
+  "commitTotal": 5934,
+  "commitMean": 16.257534246575343,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 17.063583815028903,
+  "commitActiveMean": 17.10086455331412,
   "commitMax": 138,
-  "currentStreak": 324,
-  "longestStreak": 324,
-  "additions": 2011925,
-  "deletions": 558308,
-  "prs": 695,
+  "currentStreak": 325,
+  "longestStreak": 325,
+  "additions": 2033645,
+  "deletions": 563029,
+  "prs": 704,
   "mergedPrs": 666,
-  "prMergeRatio": 95.8273381294964,
-  "prWeeklyMean": 13.365384615384615,
+  "prMergeRatio": 94.60227272727273,
+  "prWeeklyMean": 13.538461538461538,
   "prWeeklyMedian": 10.0,
   "prWeeklyP95": 32.79999999999998,
   "prWeeklyMax": 79,
@@ -2492,13 +2492,13 @@
     ],
     [
       "2026-12-07",
-      1
+      10
     ]
   ],
   "topWeek": [
     [
       "explainer-shorts",
-      46
+      60
     ],
     [
       "pravah",
@@ -2520,7 +2520,7 @@
     ],
     [
       "explainer-shorts",
-      46
+      75
     ],
     [
       "dhvani",
@@ -2542,7 +2542,7 @@
     ],
     [
       "hyprfolio",
-      514
+      515
     ],
     [
       "pomo",
@@ -2605,6 +2605,10 @@
       90
     ],
     [
+      "explainer-shorts",
+      75
+    ],
+    [
       "saarthi",
       74
     ],
@@ -2631,10 +2635,6 @@
     [
       "fleetflow",
       53
-    ],
-    [
-      "explainer-shorts",
-      46
     ],
     [
       "dhvani",
@@ -2720,15 +2720,15 @@
   "languages": [
     [
       "TypeScript",
-      12610977
+      13052217
+    ],
+    [
+      "Python",
+      1359483
     ],
     [
       "JavaScript",
       1355809
-    ],
-    [
-      "Python",
-      1323346
     ],
     [
       "Kotlin",
@@ -2844,11 +2844,11 @@
   "categories": [
     [
       "AI / Voice",
-      2163
+      2192
     ],
     [
       "Linux / CLI",
-      1248
+      1249
     ],
     [
       "Web Apps",
@@ -2866,8 +2866,8 @@
   "weekdayMean": [
     16.51923076923077,
     13.807692307692308,
-    15.339622641509434,
-    20.192307692307693,
+    15.653846153846153,
+    20.358490566037737,
     16.25,
     16.53846153846154,
     14.596153846153847
@@ -2876,7 +2876,7 @@
     49,
     50,
     50,
-    49,
+    50,
     50,
     49,
     49
@@ -2930,20 +2930,20 @@
     ],
     [
       "2026-12-01",
-      130
+      160
     ]
   ],
-  "velocity30d": 353,
-  "velocityPrev30d": 395,
-  "velocityTrendPct": -10.632911392405063,
-  "momentum7d": 102,
+  "velocity30d": 382,
+  "velocityPrev30d": 393,
+  "velocityTrendPct": -2.7989821882951653,
+  "momentum7d": 116,
   "momentumScore": 88,
   "shipping7d": 4,
   "shipping30d": 12,
-  "focusTop3Pct": 42.9369918699187,
-  "hhi": 0.10114164022737789,
-  "entropy": 4.168493280444359,
-  "entropyNormalized": 0.7590321895591589,
+  "focusTop3Pct": 42.736771149309064,
+  "hhi": 0.10025043481895957,
+  "entropy": 4.18039635844246,
+  "entropyNormalized": 0.7611995960409629,
   "punchcard": [
     [
       25,
@@ -3016,7 +3016,7 @@
       41,
       48,
       50,
-      29,
+      30,
       43,
       26,
       34,
@@ -3031,20 +3031,20 @@
       3,
       1,
       18,
-      18,
-      46,
-      71,
+      19,
+      48,
+      74,
       122,
-      68,
-      65,
-      94,
-      75,
-      79,
       69,
+      69,
+      95,
+      78,
+      82,
+      71,
+      43,
+      23,
+      41,
       42,
-      21,
-      37,
-      40,
       48,
       35,
       34
@@ -4481,9 +4481,8 @@
     }
   ],
   "contributions": {
-    "total": 8794,
+    "total": 8833,
     "daily": {
-      "2025-12-10": 0,
       "2025-12-11": 80,
       "2025-12-12": 99,
       "2025-12-13": 9,
@@ -4847,8 +4846,9 @@
       "2026-12-06": 1,
       "2026-12-07": 6,
       "2026-12-08": 9,
-      "2026-12-09": 7,
-      "2026-12-10": 0
+      "2026-12-09": 8,
+      "2026-12-10": 38,
+      "2026-12-11": 0
     }
   }
 }
