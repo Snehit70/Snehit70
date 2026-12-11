@@ -1,32 +1,32 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "windowDays": 365,
   "repos": [
     {
       "name": "explainer-shorts",
       "description": "Pipeline for illustrated build-up explainer shorts",
       "url": "https://github.com/Snehit70/explainer-shorts",
-      "pushedAt": "2026-12-10T14:33:33Z",
+      "pushedAt": "2026-12-11T15:04:54Z",
       "isPrivate": true,
       "primaryLanguage": "TypeScript",
       "defaultBranch": "main",
       "languages": [
         {
-          "size": 1101103,
+          "size": 1769338,
           "node": {
             "name": "TypeScript",
             "color": "#3178c6"
           }
         },
         {
-          "size": 158054,
+          "size": 177612,
           "node": {
             "name": "Python",
             "color": "#3572A5"
           }
         },
         {
-          "size": 28794,
+          "size": 32004,
           "node": {
             "name": "JavaScript",
             "color": "#f1e05a"
@@ -45,7 +45,7 @@
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-10T11:42:27Z",
+      "pushedAt": "2026-12-11T12:26:44Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -76,6 +76,24 @@
           "node": {
             "name": "CSS",
             "color": "#663399"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Snehit70",
+      "description": "My GitHub profile README",
+      "url": "https://github.com/Snehit70/Snehit70",
+      "pushedAt": "2026-12-10T14:46:55Z",
+      "isPrivate": false,
+      "primaryLanguage": "Python",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 52132,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
           }
         }
       ]
@@ -115,24 +133,6 @@
           "node": {
             "name": "HTML",
             "color": "#e34c26"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Snehit70",
-      "description": "My GitHub profile README",
-      "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-09T11:54:02Z",
-      "isPrivate": false,
-      "primaryLanguage": "Python",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 52132,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
           }
         }
       ]
@@ -1856,48 +1856,47 @@
   "burstDays": 36,
   "burstThreshold": 43.0,
   "longestGap": 10,
-  "meanGapDays": 1.0520231213872833,
+  "meanGapDays": 1.023121387283237,
   "hourDistribution": [
     95,
-    63,
+    71,
     11,
     8,
     18,
     18,
     142,
-    171,
-    264,
-    363,
-    462,
-    465,
-    543,
-    433,
-    399,
+    170,
+    258,
+    360,
+    455,
+    461,
+    544,
+    428,
+    397,
     359,
-    297,
-    280,
+    296,
+    281,
     260,
-    348,
-    257,
-    230,
+    352,
+    258,
+    228,
     276,
-    172
+    173
   ],
   "peakHour": 12,
   "hourBuckets": {
-    "night (00\u201306)": 213,
-    "morning (06\u201312)": 1867,
-    "afternoon (12\u201318)": 2311,
-    "evening (18\u201324)": 1543
+    "night (00\u201306)": 221,
+    "morning (06\u201312)": 1846,
+    "afternoon (12\u201318)": 2305,
+    "evening (18\u201324)": 1547
   },
-  "additionsPct": 78.31730128618378,
-  "avgCommitSize": 437.59251769464106,
+  "additionsPct": 78.48429808870591,
+  "avgCommitSize": 441.4586923466802,
   "prActiveWeeks": 52,
-  "prThis4w": 84,
+  "prThis4w": 98,
   "prPrev4w": 41,
-  "prTrendPct": 104.8780487804878,
+  "prTrendPct": 139.02439024390242,
   "daily": {
-    "2025-12-11": 40,
     "2025-12-12": 0,
     "2025-12-13": 0,
     "2025-12-14": 0,
@@ -2261,24 +2260,25 @@
     "2026-12-07": 5,
     "2026-12-08": 9,
     "2026-12-09": 8,
-    "2026-12-10": 29
+    "2026-12-10": 31,
+    "2026-12-11": 23
   },
   "activeDaysPct": 95.06849315068493,
-  "commitTotal": 5934,
-  "commitMean": 16.257534246575343,
+  "commitTotal": 5919,
+  "commitMean": 16.216438356164385,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 17.10086455331412,
+  "commitActiveMean": 17.05763688760807,
   "commitMax": 138,
-  "currentStreak": 325,
-  "longestStreak": 325,
-  "additions": 2033645,
-  "deletions": 563029,
-  "prs": 704,
-  "mergedPrs": 666,
-  "prMergeRatio": 94.60227272727273,
-  "prWeeklyMean": 13.538461538461538,
-  "prWeeklyMedian": 10.0,
+  "currentStreak": 326,
+  "longestStreak": 326,
+  "additions": 2050790,
+  "deletions": 562204,
+  "prs": 718,
+  "mergedPrs": 680,
+  "prMergeRatio": 94.70752089136491,
+  "prWeeklyMean": 13.807692307692308,
+  "prWeeklyMedian": 10.5,
   "prWeeklyP95": 32.79999999999998,
   "prWeeklyMax": 79,
   "prRecent": [
@@ -2492,13 +2492,13 @@
     ],
     [
       "2026-12-07",
-      10
+      24
     ]
   ],
   "topWeek": [
     [
       "explainer-shorts",
-      60
+      62
     ],
     [
       "pravah",
@@ -2506,7 +2506,7 @@
     ],
     [
       "hyprfolio",
-      8
+      7
     ],
     [
       "blog",
@@ -2520,7 +2520,7 @@
     ],
     [
       "explainer-shorts",
-      75
+      99
     ],
     [
       "dhvani",
@@ -2542,7 +2542,7 @@
     ],
     [
       "hyprfolio",
-      515
+      516
     ],
     [
       "pomo",
@@ -2561,10 +2561,6 @@
       287
     ],
     [
-      "fateWheel",
-      198
-    ],
-    [
       "dotfiles",
       186
     ],
@@ -2575,6 +2571,10 @@
     [
       "saksham",
       160
+    ],
+    [
+      "fateWheel",
+      158
     ],
     [
       "praxis",
@@ -2593,6 +2593,10 @@
       101
     ],
     [
+      "explainer-shorts",
+      99
+    ],
+    [
       "lapstat",
       93
     ],
@@ -2603,10 +2607,6 @@
     [
       "lazydev",
       90
-    ],
-    [
-      "explainer-shorts",
-      75
     ],
     [
       "saarthi",
@@ -2720,15 +2720,15 @@
   "languages": [
     [
       "TypeScript",
-      13052217
+      13720452
     ],
     [
       "Python",
-      1359483
+      1379041
     ],
     [
       "JavaScript",
-      1355809
+      1359019
     ],
     [
       "Kotlin",
@@ -2844,15 +2844,15 @@
   "categories": [
     [
       "AI / Voice",
-      2192
+      2216
     ],
     [
       "Linux / CLI",
-      1249
+      1250
     ],
     [
       "Web Apps",
-      1069
+      1029
     ],
     [
       "Other",
@@ -2867,8 +2867,8 @@
     16.51923076923077,
     13.807692307692308,
     15.653846153846153,
-    20.358490566037737,
-    16.25,
+    20.01923076923077,
+    16.37735849056604,
     16.53846153846154,
     14.596153846153847
   ],
@@ -2876,8 +2876,8 @@
     49,
     50,
     50,
-    50,
-    50,
+    49,
+    51,
     49,
     49
   ],
@@ -2930,20 +2930,20 @@
     ],
     [
       "2026-12-01",
-      160
+      185
     ]
   ],
-  "velocity30d": 382,
+  "velocity30d": 406,
   "velocityPrev30d": 393,
-  "velocityTrendPct": -2.7989821882951653,
-  "momentum7d": 116,
-  "momentumScore": 88,
+  "velocityTrendPct": 3.307888040712468,
+  "momentum7d": 117,
+  "momentumScore": 89,
   "shipping7d": 4,
   "shipping30d": 12,
-  "focusTop3Pct": 42.736771149309064,
-  "hhi": 0.10025043481895957,
-  "entropy": 4.18039635844246,
-  "entropyNormalized": 0.7611995960409629,
+  "focusTop3Pct": 42.8619699273526,
+  "hhi": 0.10050135921497631,
+  "entropy": 4.182100849335354,
+  "entropyNormalized": 0.7615099632090202,
   "punchcard": [
     [
       25,
@@ -3031,45 +3031,45 @@
       3,
       1,
       18,
-      19,
-      48,
-      74,
-      122,
+      18,
+      41,
       69,
-      69,
-      95,
-      78,
+      115,
+      65,
+      65,
+      90,
+      76,
       82,
-      71,
-      43,
+      70,
+      41,
       23,
       41,
-      42,
-      48,
+      43,
+      46,
       35,
-      34
+      35
     ],
     [
       19,
-      6,
+      14,
       1,
       1,
       0,
       0,
       17,
       21,
+      58,
       57,
-      55,
       70,
       86,
-      71,
+      76,
       39,
       58,
       53,
       35,
-      23,
+      26,
       40,
-      48,
+      52,
       34,
       16,
       40,
@@ -4481,9 +4481,8 @@
     }
   ],
   "contributions": {
-    "total": 8833,
+    "total": 8806,
     "daily": {
-      "2025-12-11": 80,
       "2025-12-12": 99,
       "2025-12-13": 9,
       "2025-12-14": 7,
@@ -4847,8 +4846,9 @@
       "2026-12-07": 6,
       "2026-12-08": 9,
       "2026-12-09": 8,
-      "2026-12-10": 38,
-      "2026-12-11": 0
+      "2026-12-10": 40,
+      "2026-12-11": 51,
+      "2026-12-12": 0
     }
   }
 }
