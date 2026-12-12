@@ -59,9 +59,9 @@
 <text x="852.0" y="220.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="end" >24 languages · all-time · by bytes</text>
 <clipPath id="lc"><rect x="28" y="236" width="824" height="10" rx="5"/></clipPath><g clip-path="url(#lc)"><g class="grow" style="animation-delay:500ms">
 <rect x="28.0" y="236" width="487.4" height="10" fill="#3178c6"/>
-<rect x="517.4" y="236" width="47.2" height="10" fill="#3572A5"/>
-<rect x="566.6" y="236" width="46.5" height="10" fill="#f1e05a"/>
-<rect x="615.1" y="236" width="40.4" height="10" fill="#A97BFF"/>
+<rect x="517.4" y="236" width="47.3" height="10" fill="#3572A5"/>
+<rect x="566.7" y="236" width="46.5" height="10" fill="#f1e05a"/>
+<rect x="615.2" y="236" width="40.4" height="10" fill="#A97BFF"/>
 <rect x="657.5" y="236" width="40.3" height="10" fill="#00B4AB"/>
 <rect x="699.8" y="236" width="24.2" height="10" fill="#41b883"/>
 <rect x="726.0" y="236" width="22.3" height="10" fill="#663399"/>
@@ -92,7 +92,7 @@
 <text x="28.0" y="336.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="0.6">PULL REQUESTS · 12 MONTHS</text>
 <text x="616.0" y="336.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="end" >per week</text>
 <g class="rise" style="animation-delay:400ms">
-<path d="M29.5,454.0 V454.0 Q29.5,452.8 30.7,452.8 H36.4 Q37.6,452.8 37.6,454.0 V454.0 Z" fill="#d1d9e0" />
+
 </g>
 <g class="rise" style="animation-delay:408ms">
 <path d="M40.6,454.0 V453.1 Q40.6,451.6 42.1,451.6 H47.2 Q48.7,451.6 48.7,453.1 V454.0 Z" fill="#d1d9e0" />
@@ -248,14 +248,14 @@
 <path d="M595.3,454.0 V417.8 Q595.3,416.3 596.8,416.3 H601.9 Q603.4,416.3 603.4,417.8 V454.0 Z" fill="#d1d9e0" />
 </g>
 <g class="rise" style="animation-delay:816ms">
-<path d="M606.4,454.0 V426.3 Q606.4,424.8 607.9,424.8 H613.0 Q614.5,424.8 614.5,426.3 V454.0 Z" fill="#d1d9e0" />
+<path d="M606.4,454.0 V417.8 Q606.4,416.3 607.9,416.3 H613.0 Q614.5,416.3 614.5,417.8 V454.0 Z" fill="#d1d9e0" />
 </g>
 <g class="show" style="animation-delay:1216ms"><text x="342.6" y="367.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start" >79 · week of Jun 15</text></g>
 <line x1="28" y1="454" x2="616" y2="454" stroke="#d1d9e0"/>
 <text x="28.0" y="472.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="start" >Dec '25</text>
 <text x="616.0" y="472.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="end" >this week</text>
 <line x1="636" y1="358" x2="636" y2="454" stroke="#eff2f5"/>
-<g class="fade" style="animation-delay:1000ms"><text x="656" y="376.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">718<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">opened</tspan></text></g>
-<g class="fade" style="animation-delay:1070ms"><text x="656" y="420.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">95%<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">merged</tspan></text></g>
-<g class="fade" style="animation-delay:1140ms"><text x="656" y="464.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">52 of 53<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">weeks with PRs</tspan></text></g>
+<g class="fade" style="animation-delay:1000ms"><text x="656" y="376.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">724<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">opened</tspan></text></g>
+<g class="fade" style="animation-delay:1070ms"><text x="656" y="420.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">94%<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">merged</tspan></text></g>
+<g class="fade" style="animation-delay:1140ms"><text x="656" y="464.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">51 of 53<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">weeks with PRs</tspan></text></g>
 </svg>
