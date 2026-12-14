@@ -1,12 +1,51 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "windowDays": 365,
   "repos": [
+    {
+      "name": "explainer-shorts",
+      "description": "Pipeline for illustrated build-up explainer shorts",
+      "url": "https://github.com/Snehit70/explainer-shorts",
+      "pushedAt": "2026-12-14T13:47:07Z",
+      "isPrivate": true,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 2403595,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 189768,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 32004,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 5169,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        }
+      ]
+    },
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-13T10:26:04Z",
+      "pushedAt": "2026-12-14T11:10:13Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -42,49 +81,10 @@
       ]
     },
     {
-      "name": "explainer-shorts",
-      "description": "Pipeline for illustrated build-up explainer shorts",
-      "url": "https://github.com/Snehit70/explainer-shorts",
-      "pushedAt": "2026-12-13T02:56:39Z",
-      "isPrivate": true,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 2047528,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 187573,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        },
-        {
-          "size": 32004,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 5169,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
-          }
-        }
-      ]
-    },
-    {
       "name": "Snehit70",
       "description": "My GitHub profile README",
       "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-12T15:01:52Z",
+      "pushedAt": "2026-12-13T13:46:29Z",
       "isPrivate": false,
       "primaryLanguage": "Python",
       "defaultBranch": "main",
@@ -1855,10 +1855,10 @@
   },
   "burstDays": 36,
   "burstThreshold": 43.0,
-  "longestGap": 8,
-  "meanGapDays": 1.0229885057471264,
+  "longestGap": 7,
+  "meanGapDays": 1.0229226361031518,
   "hourDistribution": [
-    97,
+    99,
     71,
     11,
     8,
@@ -1871,33 +1871,32 @@
     458,
     461,
     544,
-    428,
+    429,
     397,
     360,
-    296,
+    297,
     281,
-    261,
-    353,
+    270,
+    357,
     258,
     228,
-    276,
+    280,
     178
   ],
   "peakHour": 12,
   "hourBuckets": {
-    "night (00\u201306)": 223,
+    "night (00\u201306)": 225,
     "morning (06\u201312)": 1851,
-    "afternoon (12\u201318)": 2306,
-    "evening (18\u201324)": 1554
+    "afternoon (12\u201318)": 2308,
+    "evening (18\u201324)": 1571
   },
-  "additionsPct": 78.54455361686965,
-  "avgCommitSize": 441.71452645770137,
+  "additionsPct": 78.61504348920211,
+  "avgCommitSize": 441.7553316540722,
   "prActiveWeeks": 51,
-  "prThis4w": 106,
-  "prPrev4w": 41,
-  "prTrendPct": 158.53658536585365,
+  "prThis4w": 91,
+  "prPrev4w": 38,
+  "prTrendPct": 139.4736842105263,
   "daily": {
-    "2025-12-14": 0,
     "2025-12-15": 0,
     "2025-12-16": 0,
     "2025-12-17": 0,
@@ -2261,31 +2260,28 @@
     "2026-12-10": 31,
     "2026-12-11": 23,
     "2026-12-12": 10,
-    "2026-12-13": 5
+    "2026-12-13": 9,
+    "2026-12-14": 17
   },
-  "activeDaysPct": 95.61643835616438,
-  "commitTotal": 5934,
-  "commitMean": 16.257534246575343,
+  "activeDaysPct": 95.8904109589041,
+  "commitTotal": 5955,
+  "commitMean": 16.315068493150687,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 17.002865329512893,
+  "commitActiveMean": 17.014285714285716,
   "commitMax": 138,
-  "currentStreak": 328,
-  "longestStreak": 328,
-  "additions": 2058758,
-  "deletions": 562376,
-  "prs": 725,
-  "mergedPrs": 679,
-  "prMergeRatio": 93.65517241379311,
-  "prWeeklyMean": 14.215686274509803,
-  "prWeeklyMedian": 11,
-  "prWeeklyP95": 33.5,
-  "prWeeklyMax": 79,
+  "currentStreak": 329,
+  "longestStreak": 329,
+  "additions": 2068089,
+  "deletions": 562564,
+  "prs": 657,
+  "mergedPrs": 614,
+  "prMergeRatio": 93.45509893455099,
+  "prWeeklyMean": 12.882352941176471,
+  "prWeeklyMedian": 9,
+  "prWeeklyP95": 30.5,
+  "prWeeklyMax": 76,
   "prRecent": [
-    [
-      "2025-12-08",
-      0
-    ],
     [
       "2025-12-15",
       2
@@ -2340,31 +2336,31 @@
     ],
     [
       "2026-03-16",
-      35
+      21
     ],
     [
       "2026-03-23",
-      13
+      2
     ],
     [
       "2026-03-30",
-      12
-    ],
-    [
-      "2026-04-06",
-      24
-    ],
-    [
-      "2026-04-13",
-      10
-    ],
-    [
-      "2026-04-20",
       8
     ],
     [
+      "2026-04-06",
+      12
+    ],
+    [
+      "2026-04-13",
+      9
+    ],
+    [
+      "2026-04-20",
+      4
+    ],
+    [
       "2026-04-27",
-      10
+      5
     ],
     [
       "2026-05-04",
@@ -2372,15 +2368,15 @@
     ],
     [
       "2026-05-11",
-      35
+      27
     ],
     [
       "2026-05-18",
-      21
+      20
     ],
     [
       "2026-05-25",
-      10
+      7
     ],
     [
       "2026-06-01",
@@ -2392,11 +2388,11 @@
     ],
     [
       "2026-06-15",
-      79
+      76
     ],
     [
       "2026-06-22",
-      22
+      20
     ],
     [
       "2026-06-29",
@@ -2493,12 +2489,16 @@
     [
       "2026-12-07",
       32
+    ],
+    [
+      "2026-12-14",
+      0
     ]
   ],
   "topWeek": [
     [
       "explainer-shorts",
-      75
+      95
     ],
     [
       "hyprfolio",
@@ -2507,10 +2507,6 @@
     [
       "blog",
       5
-    ],
-    [
-      "pravah",
-      4
     ]
   ],
   "topMonth": [
@@ -2520,7 +2516,7 @@
     ],
     [
       "explainer-shorts",
-      112
+      132
     ],
     [
       "dhvani",
@@ -2532,7 +2528,7 @@
     ],
     [
       "swachh",
-      25
+      19
     ]
   ],
   "topYear": [
@@ -2542,7 +2538,7 @@
     ],
     [
       "hyprfolio",
-      518
+      519
     ],
     [
       "pomo",
@@ -2585,12 +2581,12 @@
       140
     ],
     [
-      "PLMPRO",
-      115
+      "explainer-shorts",
+      132
     ],
     [
-      "explainer-shorts",
-      112
+      "PLMPRO",
+      115
     ],
     [
       "coursestate",
@@ -2720,11 +2716,11 @@
   "languages": [
     [
       "TypeScript",
-      13998642
+      14354709
     ],
     [
       "Python",
-      1389002
+      1391197
     ],
     [
       "JavaScript",
@@ -2816,13 +2812,13 @@
     ]
   ],
   "languageColors": {
-    "Vue": "#41b883",
     "TypeScript": "#3178c6",
-    "HTML": "#e34c26",
-    "CSS": "#663399",
     "Python": "#3572A5",
     "JavaScript": "#f1e05a",
     "Shell": "#89e051",
+    "Vue": "#41b883",
+    "HTML": "#e34c26",
+    "CSS": "#663399",
     "Astro": "#ff5a03",
     "MDX": "#fcb32c",
     "QML": "#44a51c",
@@ -2844,11 +2840,11 @@
   "categories": [
     [
       "AI / Voice",
-      2229
+      2249
     ],
     [
       "Linux / CLI",
-      1252
+      1253
     ],
     [
       "Web Apps",
@@ -2864,16 +2860,16 @@
     ]
   ],
   "weekdayMean": [
-    16.51923076923077,
+    16.528301886792452,
     13.807692307692308,
     15.653846153846153,
     20.01923076923077,
     16.692307692307693,
     16.73076923076923,
-    14.415094339622641
+    14.76923076923077
   ],
   "weekdayActive": [
-    49,
+    50,
     50,
     50,
     49,
@@ -2930,23 +2926,23 @@
     ],
     [
       "2026-12-01",
-      200
+      221
     ]
   ],
-  "velocity30d": 400,
-  "velocityPrev30d": 403,
-  "velocityTrendPct": -0.7444168734491315,
-  "momentum7d": 91,
-  "momentumScore": 88,
-  "shipping7d": 4,
+  "velocity30d": 412,
+  "velocityPrev30d": 380,
+  "velocityTrendPct": 8.421052631578947,
+  "momentum7d": 107,
+  "momentumScore": 90,
+  "shipping7d": 3,
   "shipping30d": 12,
-  "focusTop3Pct": 42.787327266599256,
-  "hhi": 0.10013053372515034,
-  "entropy": 4.1854497710520375,
-  "entropyNormalized": 0.7621197613332492,
+  "focusTop3Pct": 42.653232577665825,
+  "hhi": 0.09959242316252385,
+  "entropy": 4.190116286961034,
+  "entropyNormalized": 0.762969477417628,
   "punchcard": [
     [
-      25,
+      27,
       29,
       4,
       0,
@@ -2959,13 +2955,13 @@
       41,
       39,
       174,
-      73,
+      74,
       37,
       41,
-      42,
+      43,
       44,
-      49,
-      40,
+      58,
+      44,
       27,
       18,
       27,
@@ -3124,7 +3120,7 @@
       52,
       41,
       22,
-      43,
+      47,
       37
     ]
   ],
@@ -4481,9 +4477,8 @@
     }
   ],
   "contributions": {
-    "total": 8722,
+    "total": 8716,
     "daily": {
-      "2025-12-14": 7,
       "2025-12-15": 0,
       "2025-12-16": 4,
       "2025-12-17": 1,
@@ -4576,31 +4571,31 @@
       "2026-03-14": 16,
       "2026-03-15": 4,
       "2026-03-16": 5,
-      "2026-03-17": 12,
-      "2026-03-18": 30,
-      "2026-03-19": 62,
+      "2026-03-17": 11,
+      "2026-03-18": 28,
+      "2026-03-19": 58,
       "2026-03-20": 12,
       "2026-03-21": 102,
       "2026-03-22": 54,
       "2026-03-23": 1,
-      "2026-03-24": 48,
-      "2026-03-25": 41,
-      "2026-03-26": 67,
+      "2026-03-24": 47,
+      "2026-03-25": 39,
+      "2026-03-26": 66,
       "2026-03-27": 25,
       "2026-03-28": 25,
       "2026-03-29": 16,
       "2026-03-30": 21,
-      "2026-03-31": 9,
-      "2026-04-01": 34,
+      "2026-03-31": 8,
+      "2026-04-01": 33,
       "2026-04-02": 31,
       "2026-04-03": 29,
       "2026-04-04": 4,
       "2026-04-05": 5,
       "2026-04-06": 38,
-      "2026-04-07": 42,
+      "2026-04-07": 41,
       "2026-04-08": 44,
-      "2026-04-09": 92,
-      "2026-04-10": 29,
+      "2026-04-09": 91,
+      "2026-04-10": 25,
       "2026-04-11": 1,
       "2026-04-12": 21,
       "2026-04-13": 32,
@@ -4679,7 +4674,7 @@
       "2026-06-25": 35,
       "2026-06-26": 30,
       "2026-06-27": 61,
-      "2026-06-28": 31,
+      "2026-06-28": 30,
       "2026-06-29": 25,
       "2026-06-30": 37,
       "2026-07-01": 89,
@@ -4847,8 +4842,9 @@
       "2026-12-10": 40,
       "2026-12-11": 51,
       "2026-12-12": 19,
-      "2026-12-13": 5,
-      "2026-12-14": 0
+      "2026-12-13": 9,
+      "2026-12-14": 17,
+      "2026-12-15": 0
     }
   }
 }
