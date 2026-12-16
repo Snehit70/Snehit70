@@ -1,51 +1,12 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "windowDays": 365,
   "repos": [
-    {
-      "name": "explainer-shorts",
-      "description": "Pipeline for illustrated build-up explainer shorts",
-      "url": "https://github.com/Snehit70/explainer-shorts",
-      "pushedAt": "2026-12-14T13:47:07Z",
-      "isPrivate": true,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 2403595,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 189768,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        },
-        {
-          "size": 32004,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 5169,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
-          }
-        }
-      ]
-    },
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-14T11:10:13Z",
+      "pushedAt": "2026-12-16T10:23:45Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -81,10 +42,88 @@
       ]
     },
     {
+      "name": "dhvani",
+      "description": "Stream Android playback audio to a Linux laptop over Wi-Fi or USB",
+      "url": "https://github.com/Snehit70/dhvani",
+      "pushedAt": "2026-12-15T10:41:43Z",
+      "isPrivate": false,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 209521,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 161489,
+          "node": {
+            "name": "Java",
+            "color": "#b07219"
+          }
+        },
+        {
+          "size": 76654,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        },
+        {
+          "size": 7086,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        }
+      ]
+    },
+    {
+      "name": "explainer-shorts",
+      "description": "Pipeline for illustrated build-up explainer shorts",
+      "url": "https://github.com/Snehit70/explainer-shorts",
+      "pushedAt": "2026-12-15T03:40:09Z",
+      "isPrivate": true,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 2403595,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 189768,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 32004,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 5169,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        }
+      ]
+    },
+    {
       "name": "Snehit70",
       "description": "My GitHub profile README",
       "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-13T13:46:29Z",
+      "pushedAt": "2026-12-14T14:45:07Z",
       "isPrivate": false,
       "primaryLanguage": "Python",
       "defaultBranch": "main",
@@ -388,45 +427,6 @@
           "node": {
             "name": "HTML",
             "color": "#e34c26"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dhvani",
-      "description": "Stream Android playback audio to a Linux laptop over Wi-Fi or USB",
-      "url": "https://github.com/Snehit70/dhvani",
-      "pushedAt": "2026-11-28T03:56:15Z",
-      "isPrivate": false,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 209521,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 161489,
-          "node": {
-            "name": "Java",
-            "color": "#b07219"
-          }
-        },
-        {
-          "size": 76654,
-          "node": {
-            "name": "HTML",
-            "color": "#e34c26"
-          }
-        },
-        {
-          "size": 7086,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
           }
         }
       ]
@@ -1854,9 +1854,9 @@
     "commits": 138
   },
   "burstDays": 36,
-  "burstThreshold": 43.0,
-  "longestGap": 7,
-  "meanGapDays": 1.0229226361031518,
+  "burstThreshold": 42.900000000000034,
+  "longestGap": 5,
+  "meanGapDays": 1.0227920227920229,
   "hourDistribution": [
     99,
     71,
@@ -1867,38 +1867,36 @@
     142,
     170,
     260,
-    360,
+    361,
     458,
     461,
     544,
     429,
     397,
-    360,
+    361,
     297,
     281,
     270,
     357,
     258,
     228,
-    280,
+    281,
     178
   ],
   "peakHour": 12,
   "hourBuckets": {
     "night (00\u201306)": 225,
-    "morning (06\u201312)": 1851,
-    "afternoon (12\u201318)": 2308,
-    "evening (18\u201324)": 1571
+    "morning (06\u201312)": 1852,
+    "afternoon (12\u201318)": 2309,
+    "evening (18\u201324)": 1572
   },
-  "additionsPct": 78.61504348920211,
-  "avgCommitSize": 441.7553316540722,
-  "prActiveWeeks": 51,
-  "prThis4w": 91,
+  "additionsPct": 78.6149727274075,
+  "avgCommitSize": 441.5345753608593,
+  "prActiveWeeks": 52,
+  "prThis4w": 93,
   "prPrev4w": 38,
-  "prTrendPct": 139.4736842105263,
+  "prTrendPct": 144.73684210526315,
   "daily": {
-    "2025-12-15": 0,
-    "2025-12-16": 0,
     "2025-12-17": 0,
     "2025-12-18": 0,
     "2025-12-19": 0,
@@ -2261,25 +2259,27 @@
     "2026-12-11": 23,
     "2026-12-12": 10,
     "2026-12-13": 9,
-    "2026-12-14": 17
+    "2026-12-14": 17,
+    "2026-12-15": 2,
+    "2026-12-16": 1
   },
-  "activeDaysPct": 95.8904109589041,
-  "commitTotal": 5955,
-  "commitMean": 16.315068493150687,
+  "activeDaysPct": 96.43835616438356,
+  "commitTotal": 5958,
+  "commitMean": 16.323287671232876,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 17.014285714285716,
+  "commitActiveMean": 16.926136363636363,
   "commitMax": 138,
-  "currentStreak": 329,
-  "longestStreak": 329,
-  "additions": 2068089,
-  "deletions": 562564,
-  "prs": 657,
+  "currentStreak": 331,
+  "longestStreak": 331,
+  "additions": 2068095,
+  "deletions": 562568,
+  "prs": 659,
   "mergedPrs": 614,
-  "prMergeRatio": 93.45509893455099,
-  "prWeeklyMean": 12.882352941176471,
-  "prWeeklyMedian": 9,
-  "prWeeklyP95": 30.5,
+  "prMergeRatio": 93.17147192716236,
+  "prWeeklyMean": 12.673076923076923,
+  "prWeeklyMedian": 9.0,
+  "prWeeklyP95": 30.449999999999996,
   "prWeeklyMax": 76,
   "prRecent": [
     [
@@ -2492,21 +2492,17 @@
     ],
     [
       "2026-12-14",
-      0
+      2
     ]
   ],
   "topWeek": [
     [
       "explainer-shorts",
-      95
+      86
     ],
     [
       "hyprfolio",
       7
-    ],
-    [
-      "blog",
-      5
     ]
   ],
   "topMonth": [
@@ -2516,7 +2512,7 @@
     ],
     [
       "explainer-shorts",
-      132
+      133
     ],
     [
       "dhvani",
@@ -2527,8 +2523,8 @@
       30
     ],
     [
-      "swachh",
-      19
+      "blog",
+      17
     ]
   ],
   "topYear": [
@@ -2538,7 +2534,7 @@
     ],
     [
       "hyprfolio",
-      519
+      521
     ],
     [
       "pomo",
@@ -2582,7 +2578,7 @@
     ],
     [
       "explainer-shorts",
-      132
+      133
     ],
     [
       "PLMPRO",
@@ -2812,19 +2808,19 @@
     ]
   ],
   "languageColors": {
-    "TypeScript": "#3178c6",
-    "Python": "#3572A5",
-    "JavaScript": "#f1e05a",
-    "Shell": "#89e051",
     "Vue": "#41b883",
+    "TypeScript": "#3178c6",
     "HTML": "#e34c26",
     "CSS": "#663399",
+    "Java": "#b07219",
+    "Shell": "#89e051",
+    "Python": "#3572A5",
+    "JavaScript": "#f1e05a",
     "Astro": "#ff5a03",
     "MDX": "#fcb32c",
     "QML": "#44a51c",
     "Kotlin": "#A97BFF",
     "C++": "#f34b7d",
-    "Java": "#b07219",
     "Dart": "#00B4AB",
     "Rust": "#dea584",
     "Rhai": "#FBA63B",
@@ -2840,11 +2836,11 @@
   "categories": [
     [
       "AI / Voice",
-      2249
+      2250
     ],
     [
       "Linux / CLI",
-      1253
+      1255
     ],
     [
       "Web Apps",
@@ -2860,9 +2856,9 @@
     ]
   ],
   "weekdayMean": [
-    16.528301886792452,
-    13.807692307692308,
-    15.653846153846153,
+    16.846153846153847,
+    13.846153846153847,
+    15.377358490566039,
     20.01923076923077,
     16.692307692307693,
     16.73076923076923,
@@ -2870,8 +2866,8 @@
   ],
   "weekdayActive": [
     50,
-    50,
-    50,
+    51,
+    51,
     49,
     51,
     50,
@@ -2926,20 +2922,20 @@
     ],
     [
       "2026-12-01",
-      221
+      224
     ]
   ],
-  "velocity30d": 412,
-  "velocityPrev30d": 380,
-  "velocityTrendPct": 8.421052631578947,
-  "momentum7d": 107,
-  "momentumScore": 90,
-  "shipping7d": 3,
+  "velocity30d": 401,
+  "velocityPrev30d": 347,
+  "velocityTrendPct": 15.561959654178676,
+  "momentum7d": 93,
+  "momentumScore": 92,
+  "shipping7d": 2,
   "shipping30d": 12,
-  "focusTop3Pct": 42.653232577665825,
-  "hhi": 0.09959242316252385,
-  "entropy": 4.190116286961034,
-  "entropyNormalized": 0.762969477417628,
+  "focusTop3Pct": 42.665323934206114,
+  "hhi": 0.09955821442725238,
+  "entropy": 4.1901088716470145,
+  "entropyNormalized": 0.7629681271786668,
   "punchcard": [
     [
       27,
@@ -2977,7 +2973,7 @@
       17,
       16,
       23,
-      41,
+      42,
       45,
       60,
       62,
@@ -2990,7 +2986,7 @@
       30,
       30,
       50,
-      56,
+      57,
       31
     ],
     [
@@ -3009,7 +3005,7 @@
       37,
       55,
       74,
-      41,
+      42,
       48,
       50,
       30,
@@ -4477,10 +4473,8 @@
     }
   ],
   "contributions": {
-    "total": 8716,
+    "total": 8717,
     "daily": {
-      "2025-12-15": 0,
-      "2025-12-16": 4,
       "2025-12-17": 1,
       "2025-12-18": 0,
       "2025-12-19": 13,
@@ -4844,7 +4838,9 @@
       "2026-12-12": 19,
       "2026-12-13": 9,
       "2026-12-14": 17,
-      "2026-12-15": 0
+      "2026-12-15": 2,
+      "2026-12-16": 3,
+      "2026-12-17": 0
     }
   }
 }
