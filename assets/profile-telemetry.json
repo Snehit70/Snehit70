@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "windowDays": 365,
   "repos": [
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-17T03:39:02Z",
+      "pushedAt": "2026-12-18T02:52:56Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -42,10 +42,88 @@
       ]
     },
     {
+      "name": "explainer-shorts",
+      "description": "Pipeline for illustrated build-up explainer shorts",
+      "url": "https://github.com/Snehit70/explainer-shorts",
+      "pushedAt": "2026-12-17T10:16:16Z",
+      "isPrivate": true,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 2406375,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 192241,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 32004,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 5169,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        }
+      ]
+    },
+    {
+      "name": "kavach",
+      "description": "One TUI for every package on your laptop: what's outdated, what's vulnerable, and fixing it in place.",
+      "url": "https://github.com/Snehit70/kavach",
+      "pushedAt": "2026-12-17T07:23:52Z",
+      "isPrivate": false,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 407735,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 17210,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 9537,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 2087,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        }
+      ]
+    },
+    {
       "name": "Snehit70",
       "description": "My GitHub profile README",
       "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-16T11:54:31Z",
+      "pushedAt": "2026-12-17T06:24:56Z",
       "isPrivate": false,
       "primaryLanguage": "Python",
       "defaultBranch": "main",
@@ -94,84 +172,6 @@
           "node": {
             "name": "Shell",
             "color": "#89e051"
-          }
-        }
-      ]
-    },
-    {
-      "name": "explainer-shorts",
-      "description": "Pipeline for illustrated build-up explainer shorts",
-      "url": "https://github.com/Snehit70/explainer-shorts",
-      "pushedAt": "2026-12-15T03:40:09Z",
-      "isPrivate": true,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 2403595,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 189768,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        },
-        {
-          "size": 32004,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 5169,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
-          }
-        }
-      ]
-    },
-    {
-      "name": "kavach",
-      "description": "One TUI for every package on your laptop: what's outdated, what's vulnerable, and fixing it in place.",
-      "url": "https://github.com/Snehit70/kavach",
-      "pushedAt": "2026-12-10T07:23:59Z",
-      "isPrivate": false,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 407735,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 17210,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 9537,
-          "node": {
-            "name": "CSS",
-            "color": "#663399"
-          }
-        },
-        {
-          "size": 2087,
-          "node": {
-            "name": "HTML",
-            "color": "#e34c26"
           }
         }
       ]
@@ -1854,9 +1854,9 @@
     "commits": 138
   },
   "burstDays": 36,
-  "burstThreshold": 42.80000000000001,
-  "longestGap": 4,
-  "meanGapDays": 1.0227272727272727,
+  "burstThreshold": 42.69999999999999,
+  "longestGap": 3,
+  "meanGapDays": 1.0226628895184136,
   "hourDistribution": [
     99,
     71,
@@ -1866,14 +1866,14 @@
     18,
     142,
     170,
-    260,
+    261,
     362,
     458,
     461,
     544,
     429,
     397,
-    361,
+    367,
     297,
     281,
     270,
@@ -1886,18 +1886,17 @@
   "peakHour": 12,
   "hourBuckets": {
     "night (00\u201306)": 225,
-    "morning (06\u201312)": 1853,
-    "afternoon (12\u201318)": 2309,
+    "morning (06\u201312)": 1854,
+    "afternoon (12\u201318)": 2315,
     "evening (18\u201324)": 1572
   },
-  "additionsPct": 78.61495097247274,
-  "avgCommitSize": 441.46081557308275,
+  "additionsPct": 78.61337081466013,
+  "avgCommitSize": 440.99882668454575,
   "prActiveWeeks": 52,
-  "prThis4w": 93,
+  "prThis4w": 94,
   "prPrev4w": 38,
-  "prTrendPct": 144.73684210526315,
+  "prTrendPct": 147.36842105263156,
   "daily": {
-    "2025-12-18": 0,
     "2025-12-19": 0,
     "2025-12-20": 0,
     "2025-12-21": 0,
@@ -2261,23 +2260,24 @@
     "2026-12-14": 17,
     "2026-12-15": 2,
     "2026-12-16": 1,
-    "2026-12-17": 1
+    "2026-12-17": 7,
+    "2026-12-18": 1
   },
-  "activeDaysPct": 96.7123287671233,
-  "commitTotal": 5959,
-  "commitMean": 16.326027397260273,
+  "activeDaysPct": 96.98630136986301,
+  "commitTotal": 5966,
+  "commitMean": 16.345205479452055,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 16.88101983002833,
+  "commitActiveMean": 16.853107344632768,
   "commitMax": 138,
-  "currentStreak": 332,
-  "longestStreak": 332,
-  "additions": 2068096,
-  "deletions": 562569,
-  "prs": 659,
-  "mergedPrs": 614,
-  "prMergeRatio": 93.17147192716236,
-  "prWeeklyMean": 12.673076923076923,
+  "currentStreak": 333,
+  "longestStreak": 333,
+  "additions": 2068317,
+  "deletions": 562682,
+  "prs": 660,
+  "mergedPrs": 620,
+  "prMergeRatio": 93.93939393939394,
+  "prWeeklyMean": 12.692307692307692,
   "prWeeklyMedian": 9.0,
   "prWeeklyP95": 30.449999999999996,
   "prWeeklyMax": 76,
@@ -2492,13 +2492,13 @@
     ],
     [
       "2026-12-14",
-      2
+      3
     ]
   ],
   "topWeek": [
     [
       "explainer-shorts",
-      56
+      40
     ],
     [
       "hyprfolio",
@@ -2512,14 +2512,14 @@
     ],
     [
       "explainer-shorts",
-      133
-    ],
-    [
-      "dhvani",
-      38
+      139
     ],
     [
       "hyprfolio",
+      30
+    ],
+    [
+      "dhvani",
       30
     ],
     [
@@ -2534,7 +2534,7 @@
     ],
     [
       "hyprfolio",
-      522
+      523
     ],
     [
       "pomo",
@@ -2578,7 +2578,7 @@
     ],
     [
       "explainer-shorts",
-      133
+      139
     ],
     [
       "PLMPRO",
@@ -2712,11 +2712,11 @@
   "languages": [
     [
       "TypeScript",
-      14354709
+      14357489
     ],
     [
       "Python",
-      1391197
+      1393670
     ],
     [
       "JavaScript",
@@ -2813,9 +2813,9 @@
     "HTML": "#e34c26",
     "CSS": "#663399",
     "Python": "#3572A5",
-    "Java": "#b07219",
-    "Shell": "#89e051",
     "JavaScript": "#f1e05a",
+    "Shell": "#89e051",
+    "Java": "#b07219",
     "Astro": "#ff5a03",
     "MDX": "#fcb32c",
     "QML": "#44a51c",
@@ -2836,11 +2836,11 @@
   "categories": [
     [
       "AI / Voice",
-      2250
+      2256
     ],
     [
       "Linux / CLI",
-      1256
+      1257
     ],
     [
       "Web Apps",
@@ -2859,8 +2859,8 @@
     16.846153846153847,
     13.846153846153847,
     15.673076923076923,
-    19.660377358490567,
-    16.692307692307693,
+    20.153846153846153,
+    16.39622641509434,
     16.73076923076923,
     14.76923076923077
   ],
@@ -2869,7 +2869,7 @@
     51,
     51,
     50,
-    51,
+    52,
     50,
     50
   ],
@@ -2922,20 +2922,20 @@
     ],
     [
       "2026-12-01",
-      225
+      232
     ]
   ],
-  "velocity30d": 391,
-  "velocityPrev30d": 357,
-  "velocityTrendPct": 9.523809523809524,
-  "momentum7d": 63,
-  "momentumScore": 91,
+  "velocity30d": 389,
+  "velocityPrev30d": 365,
+  "velocityTrendPct": 6.575342465753424,
+  "momentum7d": 47,
+  "momentumScore": 90,
   "shipping7d": 2,
   "shipping30d": 12,
-  "focusTop3Pct": 42.67494546064776,
-  "hhi": 0.0995541750994609,
-  "entropy": 4.189995446807349,
-  "entropyNormalized": 0.762947473887751,
+  "focusTop3Pct": 42.64163593697619,
+  "hhi": 0.09939590633660023,
+  "entropy": 4.19115343890666,
+  "entropyNormalized": 0.7631583302378754,
   "punchcard": [
     [
       27,
@@ -3031,7 +3031,7 @@
       65,
       90,
       76,
-      82,
+      88,
       70,
       41,
       23,
@@ -3050,7 +3050,7 @@
       0,
       17,
       21,
-      58,
+      59,
       57,
       70,
       86,
@@ -4473,9 +4473,8 @@
     }
   ],
   "contributions": {
-    "total": 8717,
+    "total": 8731,
     "daily": {
-      "2025-12-18": 0,
       "2025-12-19": 13,
       "2025-12-20": 3,
       "2025-12-21": 9,
@@ -4839,8 +4838,9 @@
       "2026-12-14": 17,
       "2026-12-15": 2,
       "2026-12-16": 3,
-      "2026-12-17": 1,
-      "2026-12-18": 0
+      "2026-12-17": 11,
+      "2026-12-18": 4,
+      "2026-12-19": 0
     }
   }
 }
