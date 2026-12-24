@@ -248,14 +248,14 @@
 <path d="M595.3,454.0 V442.9 Q595.3,441.4 596.8,441.4 H601.9 Q603.4,441.4 603.4,442.9 V454.0 Z" fill="#d1d9e0" />
 </g>
 <g class="rise" style="animation-delay:816ms">
-<path d="M606.4,454.0 V435.3 Q606.4,433.8 607.9,433.8 H613.0 Q614.5,433.8 614.5,435.3 V454.0 Z" fill="#d1d9e0" />
+<path d="M606.4,454.0 V432.8 Q606.4,431.3 607.9,431.3 H613.0 Q614.5,431.3 614.5,432.8 V454.0 Z" fill="#d1d9e0" />
 </g>
 <g class="show" style="animation-delay:1200ms"><text x="320.5" y="367.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start" >76 · week of Jun 15</text></g>
 <line x1="28" y1="454" x2="616" y2="454" stroke="#d1d9e0"/>
 <text x="28.0" y="472.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="start" >Dec '25</text>
 <text x="616.0" y="472.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="end" >this week</text>
 <line x1="636" y1="358" x2="636" y2="454" stroke="#eff2f5"/>
-<g class="fade" style="animation-delay:1000ms"><text x="656" y="376.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">681<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">opened</tspan></text></g>
+<g class="fade" style="animation-delay:1000ms"><text x="656" y="376.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">683<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">opened</tspan></text></g>
 <g class="fade" style="animation-delay:1070ms"><text x="656" y="420.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">94%<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">merged</tspan></text></g>
 <g class="fade" style="animation-delay:1140ms"><text x="656" y="464.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">52 of 53<tspan font-size="12" font-weight="400" fill="#59636e" dx="7">weeks with PRs</tspan></text></g>
 </svg>
