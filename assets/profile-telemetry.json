@@ -1,93 +1,12 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "windowDays": 365,
   "repos": [
-    {
-      "name": "vidyut",
-      "description": "Universal-clipboard-style image & text sync between a Linux/Wayland laptop and an Android phone over the same WiFi. end-to-end encrypted.",
-      "url": "https://github.com/Snehit70/vidyut",
-      "pushedAt": "2026-12-27T06:16:31Z",
-      "isPrivate": false,
-      "primaryLanguage": "Dart",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 1185646,
-          "node": {
-            "name": "Dart",
-            "color": "#00B4AB"
-          }
-        },
-        {
-          "size": 575560,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 146182,
-          "node": {
-            "name": "Kotlin",
-            "color": "#A97BFF"
-          }
-        },
-        {
-          "size": 124422,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 33728,
-          "node": {
-            "name": "HTML",
-            "color": "#e34c26"
-          }
-        },
-        {
-          "size": 22018,
-          "node": {
-            "name": "CSS",
-            "color": "#663399"
-          }
-        },
-        {
-          "size": 18891,
-          "node": {
-            "name": "Rust",
-            "color": "#dea584"
-          }
-        },
-        {
-          "size": 14426,
-          "node": {
-            "name": "Rhai",
-            "color": "#FBA63B"
-          }
-        },
-        {
-          "size": 12263,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
-          }
-        },
-        {
-          "size": 3861,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        }
-      ]
-    },
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-27T02:59:41Z",
+      "pushedAt": "2026-12-28T03:33:40Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -118,6 +37,105 @@
           "node": {
             "name": "CSS",
             "color": "#663399"
+          }
+        }
+      ]
+    },
+    {
+      "name": "vidyut",
+      "description": "Universal-clipboard-style image & text sync between a Linux/Wayland laptop and an Android phone over the same WiFi. end-to-end encrypted.",
+      "url": "https://github.com/Snehit70/vidyut",
+      "pushedAt": "2026-12-27T06:55:44Z",
+      "isPrivate": false,
+      "primaryLanguage": "Dart",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 1343015,
+          "node": {
+            "name": "Dart",
+            "color": "#00B4AB"
+          }
+        },
+        {
+          "size": 673343,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 191416,
+          "node": {
+            "name": "Kotlin",
+            "color": "#A97BFF"
+          }
+        },
+        {
+          "size": 126631,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 33728,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        },
+        {
+          "size": 33501,
+          "node": {
+            "name": "Rust",
+            "color": "#dea584"
+          }
+        },
+        {
+          "size": 22018,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 14426,
+          "node": {
+            "name": "Rhai",
+            "color": "#FBA63B"
+          }
+        },
+        {
+          "size": 12783,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        },
+        {
+          "size": 7506,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Snehit70",
+      "description": "My GitHub profile README",
+      "url": "https://github.com/Snehit70/Snehit70",
+      "pushedAt": "2026-12-27T06:20:29Z",
+      "isPrivate": false,
+      "primaryLanguage": "Python",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 52132,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
           }
         }
       ]
@@ -157,24 +175,6 @@
           "node": {
             "name": "Shell",
             "color": "#89e051"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Snehit70",
-      "description": "My GitHub profile README",
-      "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-26T06:29:47Z",
-      "isPrivate": false,
-      "primaryLanguage": "Python",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 52132,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
           }
         }
       ]
@@ -1854,9 +1854,9 @@
     "commits": 138
   },
   "burstDays": 37,
-  "burstThreshold": 42,
-  "longestGap": 2,
-  "meanGapDays": 1.0055555555555555,
+  "burstThreshold": 41.80000000000007,
+  "longestGap": 1,
+  "meanGapDays": 1.005540166204986,
   "hourDistribution": [
     99,
     71,
@@ -1867,10 +1867,10 @@
     142,
     170,
     265,
-    366,
+    367,
     459,
     463,
-    544,
+    545,
     429,
     401,
     367,
@@ -1886,18 +1886,17 @@
   "peakHour": 12,
   "hourBuckets": {
     "night (00\u201306)": 225,
-    "morning (06\u201312)": 1865,
-    "afternoon (12\u201318)": 2319,
+    "morning (06\u201312)": 1866,
+    "afternoon (12\u201318)": 2320,
     "evening (18\u201324)": 1578
   },
-  "additionsPct": 78.63954651803361,
-  "avgCommitSize": 440.5456823116753,
-  "prActiveWeeks": 52,
-  "prThis4w": 97,
-  "prPrev4w": 63,
-  "prTrendPct": 53.96825396825397,
+  "additionsPct": 78.66566874922233,
+  "avgCommitSize": 442.8435465019202,
+  "prActiveWeeks": 53,
+  "prThis4w": 69,
+  "prPrev4w": 82,
+  "prTrendPct": -15.853658536585366,
   "daily": {
-    "2025-12-28": 0,
     "2025-12-29": 0,
     "2025-12-30": 3,
     "2025-12-31": 4,
@@ -2261,31 +2260,28 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2,
+    "2026-12-28": 1
   },
-  "activeDaysPct": 98.9041095890411,
-  "commitTotal": 5987,
-  "commitMean": 16.4027397260274,
+  "activeDaysPct": 99.17808219178083,
+  "commitTotal": 5989,
+  "commitMean": 16.40821917808219,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 16.58448753462604,
+  "commitActiveMean": 16.544198895027623,
   "commitMax": 138,
-  "currentStreak": 342,
-  "longestStreak": 342,
-  "additions": 2074155,
-  "deletions": 563392,
-  "prs": 689,
-  "mergedPrs": 645,
-  "prMergeRatio": 93.61393323657474,
-  "prWeeklyMean": 13.25,
-  "prWeeklyMedian": 9.5,
-  "prWeeklyP95": 30.449999999999996,
+  "currentStreak": 343,
+  "longestStreak": 343,
+  "additions": 2086363,
+  "deletions": 565827,
+  "prs": 692,
+  "mergedPrs": 647,
+  "prMergeRatio": 93.4971098265896,
+  "prWeeklyMean": 13.056603773584905,
+  "prWeeklyMedian": 9,
+  "prWeeklyP95": 30.4,
   "prWeeklyMax": 76,
   "prRecent": [
-    [
-      "2025-12-22",
-      0
-    ],
     [
       "2025-12-29",
       2
@@ -2492,17 +2488,25 @@
     ],
     [
       "2026-12-21",
-      24
+      25
+    ],
+    [
+      "2026-12-28",
+      2
     ]
   ],
   "topWeek": [
     [
       "pravah",
-      15
+      8
     ],
     [
       "hyprfolio",
       7
+    ],
+    [
+      "vidyut",
+      1
     ]
   ],
   "topMonth": [
@@ -2534,7 +2538,7 @@
     ],
     [
       "hyprfolio",
-      529
+      530
     ],
     [
       "pomo",
@@ -2546,7 +2550,7 @@
     ],
     [
       "vidyut",
-      330
+      331
     ],
     [
       "aceon",
@@ -2712,23 +2716,23 @@
   "languages": [
     [
       "TypeScript",
-      14357489
+      14455272
     ],
     [
       "Python",
-      1393670
+      1397315
     ],
     [
       "JavaScript",
-      1366665
-    ],
-    [
-      "Kotlin",
-      1187774
+      1368874
     ],
     [
       "Dart",
-      1185646
+      1343015
+    ],
+    [
+      "Kotlin",
+      1233008
     ],
     [
       "Vue",
@@ -2748,7 +2752,7 @@
     ],
     [
       "Shell",
-      432530
+      433050
     ],
     [
       "QML",
@@ -2775,16 +2779,16 @@
       110830
     ],
     [
+      "Rust",
+      33501
+    ],
+    [
       "C",
       22063
     ],
     [
       "TeX",
       21718
-    ],
-    [
-      "Rust",
-      18891
     ],
     [
       "MDX",
@@ -2808,17 +2812,17 @@
     ]
   ],
   "languageColors": {
-    "Dart": "#00B4AB",
+    "Vue": "#41b883",
     "TypeScript": "#3178c6",
-    "Kotlin": "#A97BFF",
-    "JavaScript": "#f1e05a",
     "HTML": "#e34c26",
     "CSS": "#663399",
+    "Dart": "#00B4AB",
+    "Kotlin": "#A97BFF",
+    "JavaScript": "#f1e05a",
     "Rust": "#dea584",
     "Rhai": "#FBA63B",
     "Shell": "#89e051",
     "Python": "#3572A5",
-    "Vue": "#41b883",
     "QML": "#44a51c",
     "Java": "#b07219",
     "Astro": "#ff5a03",
@@ -2840,7 +2844,7 @@
     ],
     [
       "Linux / CLI",
-      1263
+      1265
     ],
     [
       "Web Apps",
@@ -2856,16 +2860,16 @@
     ]
   ],
   "weekdayMean": [
-    16.96153846153846,
+    16.660377358490567,
     14.01923076923077,
     15.692307692307692,
     20.173076923076923,
     16.71153846153846,
     16.76923076923077,
-    14.528301886792454
+    14.826923076923077
   ],
   "weekdayActive": [
-    50,
+    51,
     52,
     52,
     51,
@@ -2922,20 +2926,20 @@
     ],
     [
       "2026-12-01",
-      256
+      258
     ]
   ],
-  "velocity30d": 312,
+  "velocity30d": 313,
   "velocityPrev30d": 293,
-  "velocityTrendPct": 6.484641638225256,
-  "momentum7d": 22,
+  "velocityTrendPct": 6.825938566552901,
+  "momentum7d": 16,
   "momentumScore": 91,
-  "shipping7d": 2,
-  "shipping30d": 7,
-  "focusTop3Pct": 42.84282612326708,
-  "hhi": 0.10017113243718943,
-  "entropy": 4.184850334235997,
-  "entropyNormalized": 0.762010611141952,
+  "shipping7d": 3,
+  "shipping30d": 8,
+  "focusTop3Pct": 42.84521622975455,
+  "hhi": 0.10015219364292878,
+  "entropy": 4.184734960009826,
+  "entropyNormalized": 0.7619896028913402,
   "punchcard": [
     [
       27,
@@ -2947,7 +2951,7 @@
       22,
       17,
       19,
-      42,
+      43,
       41,
       39,
       174,
@@ -3106,7 +3110,7 @@
       45,
       19,
       60,
-      51,
+      52,
       46,
       38,
       29,
@@ -3121,6 +3125,12 @@
     ]
   ],
   "releases": [
+    {
+      "repo": "vidyut",
+      "tag": "v1.20.1",
+      "date": "2026-12-27",
+      "at": "2026-12-27T12:26:08+05:30"
+    },
     {
       "repo": "pravah",
       "tag": "mobile-v3.0.46",
@@ -4473,9 +4483,8 @@
     }
   ],
   "contributions": {
-    "total": 8751,
+    "total": 8757,
     "daily": {
-      "2025-12-28": 1,
       "2025-12-29": 8,
       "2025-12-30": 8,
       "2025-12-31": 6,
@@ -4839,8 +4848,9 @@
       "2026-12-24": 7,
       "2026-12-25": 3,
       "2026-12-26": 2,
-      "2026-12-27": 4,
-      "2026-12-28": 0
+      "2026-12-27": 7,
+      "2026-12-28": 4,
+      "2026-12-29": 0
     }
   }
 }
