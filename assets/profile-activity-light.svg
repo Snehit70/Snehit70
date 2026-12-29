@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="720" viewBox="0 0 880 720" role="img" aria-labelledby="t d">
-<title id="t">Atulya Rai — build activity</title><desc id="d">8,757 contributions and 226 releases over the last year; weekly commits by project and releases per week, commits by hour of day, and the most active projects of the last 30 days.</desc>
+<title id="t">Atulya Rai — build activity</title><desc id="d">8,768 contributions and 226 releases over the last year; weekly commits by project and releases per week, commits by hour of day, and the most active projects of the last 30 days.</desc>
 <style>
 @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
@@ -17,7 +17,7 @@
 </style>
 <rect x="0.5" y="0.5" width="879" height="719" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="28.0" y="44.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1f2328" text-anchor="start" >Build activity</text>
-<text x="852.0" y="43.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#6e7781" text-anchor="end" >Dec 29, 2025 – Dec 28, 2026</text>
+<text x="852.0" y="43.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#6e7781" text-anchor="end" >Dec 30, 2025 – Dec 29, 2026</text>
 <line x1="28" y1="62.0" x2="852" y2="62.0" stroke="#eff2f5"/>
 <g class="fade" style="animation-delay:0ms">
 <text x="28.0" y="96.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="0.6">RELEASES</text>
@@ -33,13 +33,13 @@
 <line x1="440.0" y1="88" x2="440.0" y2="150" stroke="#eff2f5"/>
 <g class="fade" style="animation-delay:140ms">
 <text x="460.0" y="96.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="0.6">LAST 30 DAYS</text>
-<text x="460.0" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">508<tspan font-size="14" font-weight="500" fill="#59636e" dx="3">contributions</tspan></text>
-<text x="460.0" y="150.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start" >+5% on the 30 before</text>
+<text x="460.0" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">504<tspan font-size="14" font-weight="500" fill="#59636e" dx="3">contributions</tspan></text>
+<text x="460.0" y="150.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start" >−1% on the 30 before</text>
 </g>
 <line x1="646.0" y1="88" x2="646.0" y2="150" stroke="#eff2f5"/>
 <g class="fade" style="animation-delay:210ms">
 <text x="666.0" y="96.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="0.6">CONTRIBUTIONS</text>
-<text x="666.0" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">8,757</text>
+<text x="666.0" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1f2328" style="font-variant-numeric: tabular-nums">8,768</text>
 <text x="666.0" y="150.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start" >commits, PRs, issues, reviews</text>
 </g>
 <line x1="28" y1="172.0" x2="852" y2="172.0" stroke="#eff2f5"/>
@@ -48,7 +48,7 @@
 <rect x="28.0" y="213" width="10" height="10" rx="2" fill="#2a78d6"/>
 <text x="43.0" y="222.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">Pravah<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">1,555</tspan></text>
 <rect x="192.8" y="213" width="10" height="10" rx="2" fill="#1690b3"/>
-<text x="207.8" y="222.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">Hyprfolio<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">530</tspan></text>
+<text x="207.8" y="222.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">Hyprfolio<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">531</tspan></text>
 <rect x="357.6" y="213" width="10" height="10" rx="2" fill="#eb6834"/>
 <text x="372.6" y="222.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">Pomo<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">481</tspan></text>
 <rect x="522.4" y="213" width="10" height="10" rx="2" fill="#1baf7a"/>
@@ -58,9 +58,9 @@
 <rect x="28.0" y="237" width="10" height="10" rx="2" fill="#6250d6"/>
 <text x="43.0" y="246.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">Aceon<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">287</tspan></text>
 <rect x="192.8" y="237" width="10" height="10" rx="2" fill="#7a8c12"/>
-<text x="207.8" y="246.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">Blog<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">160</tspan></text>
+<text x="207.8" y="246.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">Blog<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">162</tspan></text>
 <rect x="357.6" y="237" width="10" height="10" rx="2" fill="#b4bcc5"/>
-<text x="372.6" y="246.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">35 more repos<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">1,872</tspan></text>
+<text x="372.6" y="246.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328">36 more repos<tspan dx="5" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">1,873</tspan></text>
 <line x1="62" y1="448.0" x2="852" y2="448.0" stroke="#eff2f5"/>
 <text x="54.0" y="452.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="end" >0</text>
 <line x1="62" y1="373.0" x2="852" y2="373.0" stroke="#eff2f5"/>
@@ -68,8 +68,8 @@
 <line x1="62" y1="298.0" x2="852" y2="298.0" stroke="#eff2f5"/>
 <text x="54.0" y="302.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="end" >400</text>
 <g class="rise" style="animation-delay:200ms">
-<path d="M63.5,446.5 V443.9 Q63.5,443.9 63.5,443.9 H75.4 Q75.4,443.9 75.4,443.9 V446.5 Z" fill="#1690b3" />
-<path d="M63.5,443.9 V443.9 Q63.5,442.8 64.6,442.8 H74.3 Q75.4,442.8 75.4,443.9 V443.9 Z" fill="#eb6834" />
+<path d="M63.5,446.5 V443.9 Q63.5,443.9 63.5,443.9 H75.4 Q75.4,443.9 75.4,443.9 V446.5 Z" fill="#1690b3"  opacity="0.45"/>
+<path d="M63.5,443.9 V443.9 Q63.5,442.8 64.6,442.8 H74.3 Q75.4,442.8 75.4,443.9 V443.9 Z" fill="#eb6834"  opacity="0.45"/>
 </g>
 <g class="rise" style="animation-delay:208ms">
 <path d="M78.4,446.5 V445.0 Q78.4,445.0 78.4,445.0 H90.3 Q90.3,445.0 90.3,445.0 V446.5 Z" fill="#1690b3" />
@@ -380,6 +380,8 @@
 </g>
 <g class="rise" style="animation-delay:616ms">
 
+
+
 </g>
 <g class="fade" style="animation-delay:800ms">
 <line x1="197.2" y1="272.0" x2="197.2" y2="448.0" stroke="#59636e" stroke-width="1" stroke-dasharray="1 3"/>
@@ -563,10 +565,10 @@
 <g class="rise" style="animation-delay:584ms"><path d="M175.8,648.0 V624.5 Q175.8,622.5 177.8,622.5 H190.7 Q192.7,622.5 192.7,624.5 V648.0 Z" fill="#d1d9e0" /><title>07:00 · 168 commits</title></g>
 <g class="rise" style="animation-delay:596ms"><path d="M196.7,648.0 V611.7 Q196.7,609.7 198.7,609.7 H211.5 Q213.5,609.7 213.5,611.7 V648.0 Z" fill="#d1d9e0" /><title>08:00 · 252 commits</title></g>
 <g class="rise" style="animation-delay:608ms"><path d="M217.5,648.0 V599.1 Q217.5,597.1 219.5,597.1 H232.3 Q234.3,597.1 234.3,599.1 V648.0 Z" fill="#d1d9e0" /><title>09:00 · 335 commits</title></g>
-<g class="rise" style="animation-delay:620ms"><path d="M238.3,648.0 V583.9 Q238.3,581.9 240.3,581.9 H253.2 Q255.2,581.9 255.2,583.9 V648.0 Z" fill="#d1d9e0" /><title>10:00 · 435 commits</title></g>
+<g class="rise" style="animation-delay:620ms"><path d="M238.3,648.0 V583.7 Q238.3,581.7 240.3,581.7 H253.2 Q255.2,581.7 255.2,583.7 V648.0 Z" fill="#d1d9e0" /><title>10:00 · 436 commits</title></g>
 <g class="rise" style="animation-delay:632ms"><path d="M259.2,648.0 V583.1 Q259.2,581.1 261.2,581.1 H274.0 Q276.0,581.1 276.0,583.1 V648.0 Z" fill="#d1d9e0" /><title>11:00 · 440 commits</title></g>
 <g class="rise" style="animation-delay:644ms"><path d="M280.0,648.0 V572.0 Q280.0,570.0 282.0,570.0 H294.8 Q296.8,570.0 296.8,572.0 V648.0 Z" fill="#787e84" /><title>12:00 · 513 commits</title></g>
-<g class="rise" style="animation-delay:656ms"><path d="M300.8,648.0 V588.9 Q300.8,586.9 302.8,586.9 H315.7 Q317.7,586.9 317.7,588.9 V648.0 Z" fill="#787e84" /><title>13:00 · 402 commits</title></g>
+<g class="rise" style="animation-delay:656ms"><path d="M300.8,648.0 V588.7 Q300.8,586.7 302.8,586.7 H315.7 Q317.7,586.7 317.7,588.7 V648.0 Z" fill="#787e84" /><title>13:00 · 403 commits</title></g>
 <g class="rise" style="animation-delay:668ms"><path d="M321.7,648.0 V593.3 Q321.7,591.3 323.7,591.3 H336.5 Q338.5,591.3 338.5,593.3 V648.0 Z" fill="#787e84" /><title>14:00 · 373 commits</title></g>
 <g class="rise" style="animation-delay:680ms"><path d="M342.5,648.0 V597.2 Q342.5,595.2 344.5,595.2 H357.3 Q359.3,595.2 359.3,597.2 V648.0 Z" fill="#787e84" /><title>15:00 · 347 commits</title></g>
 <g class="rise" style="animation-delay:692ms"><path d="M363.3,648.0 V606.1 Q363.3,604.1 365.3,604.1 H378.2 Q380.2,604.1 380.2,606.1 V648.0 Z" fill="#787e84" /><title>16:00 · 289 commits</title></g>
@@ -576,7 +578,7 @@
 <g class="rise" style="animation-delay:740ms"><path d="M446.7,648.0 V613.1 Q446.7,611.1 448.7,611.1 H461.5 Q463.5,611.1 463.5,613.1 V648.0 Z" fill="#d1d9e0" /><title>20:00 · 243 commits</title></g>
 <g class="rise" style="animation-delay:752ms"><path d="M467.5,648.0 V616.5 Q467.5,614.5 469.5,614.5 H482.3 Q484.3,614.5 484.3,616.5 V648.0 Z" fill="#d1d9e0" /><title>21:00 · 220 commits</title></g>
 <g class="rise" style="animation-delay:764ms"><path d="M488.3,648.0 V609.1 Q488.3,607.1 490.3,607.1 H503.2 Q505.2,607.1 505.2,609.1 V648.0 Z" fill="#d1d9e0" /><title>22:00 · 269 commits</title></g>
-<g class="rise" style="animation-delay:776ms"><path d="M509.2,648.0 V623.1 Q509.2,621.1 511.2,621.1 H524.0 Q526.0,621.1 526.0,623.1 V648.0 Z" fill="#d1d9e0" /><title>23:00 · 177 commits</title></g>
+<g class="rise" style="animation-delay:776ms"><path d="M509.2,648.0 V622.8 Q509.2,620.8 511.2,620.8 H524.0 Q526.0,620.8 526.0,622.8 V648.0 Z" fill="#d1d9e0" /><title>23:00 · 179 commits</title></g>
 <text x="30.0" y="670.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#6e7781" text-anchor="start" >00</text>
 <g class="show" style="animation-delay:900ms"><text x="90.5" y="692" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#59636e" font-weight="400">Night<tspan dx="5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6e7781">4%</tspan></text></g>
 <line x1="153.0" y1="652" x2="153.0" y2="657" stroke="#6e7781"/>
@@ -591,28 +593,23 @@
 <text x="572.0" y="544.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="0.6">BUSIEST PROJECTS · 30 DAYS</text>
 <g class="show" style="animation-delay:500ms">
 <text x="572.0" y="576.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start" >Pravah</text>
-<text x="852.0" y="576.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >120</text>
+<text x="852.0" y="576.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >119</text>
 <rect x="676.0" y="569.0" width="130.0" height="6" rx="3" fill="#f6f8fa"/><rect x="676.0" y="569.0" width="130.0" height="6" rx="3" fill="#2a78d6" class="grow" style="animation-delay:500ms"/>
 </g>
 <g class="show" style="animation-delay:560ms">
-<text x="572.0" y="599.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start" >Hyprfolio</text>
-<text x="852.0" y="599.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >30</text>
-<rect x="676.0" y="592.2" width="130.0" height="6" rx="3" fill="#f6f8fa"/><rect x="676.0" y="592.2" width="32.5" height="6" rx="3" fill="#1690b3" class="grow" style="animation-delay:560ms"/>
+<text x="572.0" y="605.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start" >Hyprfolio</text>
+<text x="852.0" y="605.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >30</text>
+<rect x="676.0" y="598.0" width="130.0" height="6" rx="3" fill="#f6f8fa"/><rect x="676.0" y="598.0" width="32.8" height="6" rx="3" fill="#1690b3" class="grow" style="animation-delay:560ms"/>
 </g>
 <g class="show" style="animation-delay:620ms">
-<text x="572.0" y="622.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start" >Tds-maze-final</text>
-<text x="852.0" y="622.4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >7</text>
-<rect x="676.0" y="615.4" width="130.0" height="6" rx="3" fill="#f6f8fa"/><rect x="676.0" y="615.4" width="7.6" height="6" rx="3" fill="#8c959f" class="grow" style="animation-delay:620ms"/>
+<text x="572.0" y="634.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start" >Blog</text>
+<text x="852.0" y="634.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >7</text>
+<rect x="676.0" y="627.0" width="130.0" height="6" rx="3" fill="#f6f8fa"/><rect x="676.0" y="627.0" width="7.6" height="6" rx="3" fill="#7a8c12" class="grow" style="animation-delay:620ms"/>
 </g>
 <g class="show" style="animation-delay:680ms">
-<text x="572.0" y="645.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start" >Tds-maze-r2</text>
-<text x="852.0" y="645.6" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >7</text>
-<rect x="676.0" y="638.6" width="130.0" height="6" rx="3" fill="#f6f8fa"/><rect x="676.0" y="638.6" width="7.6" height="6" rx="3" fill="#8c959f" class="grow" style="animation-delay:680ms"/>
+<text x="572.0" y="663.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start" >Vidyut</text>
+<text x="852.0" y="663.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >1</text>
+<rect x="676.0" y="656.0" width="130.0" height="6" rx="3" fill="#f6f8fa"/><rect x="676.0" y="656.0" width="6.0" height="6" rx="3" fill="#e87ba4" class="grow" style="animation-delay:680ms"/>
 </g>
-<g class="show" style="animation-delay:740ms">
-<text x="572.0" y="668.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start" >Blog</text>
-<text x="852.0" y="668.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="end" >5</text>
-<rect x="676.0" y="661.8" width="130.0" height="6" rx="3" fill="#f6f8fa"/><rect x="676.0" y="661.8" width="6.0" height="6" rx="3" fill="#7a8c12" class="grow" style="animation-delay:740ms"/>
-</g>
-<g class="show" style="animation-delay:800ms"><text x="572.0" y="692.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6e7781" text-anchor="start" >+ 144 in 3 more repos (143 private)</text></g>
+<g class="show" style="animation-delay:740ms"><text x="572.0" y="692.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6e7781" text-anchor="start" >+ 144 in 3 more repos (144 private)</text></g>
 </svg>
