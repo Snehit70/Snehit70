@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "windowDays": 365,
   "repos": [
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-29T05:03:04Z",
+      "pushedAt": "2026-12-30T03:52:43Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -37,6 +37,24 @@
           "node": {
             "name": "CSS",
             "color": "#663399"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Snehit70",
+      "description": "My GitHub profile README",
+      "url": "https://github.com/Snehit70/Snehit70",
+      "pushedAt": "2026-12-29T07:35:13Z",
+      "isPrivate": false,
+      "primaryLanguage": "Python",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 52132,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
           }
         }
       ]
@@ -129,24 +147,6 @@
           "node": {
             "name": "Java",
             "color": "#b07219"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Snehit70",
-      "description": "My GitHub profile README",
-      "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-28T07:15:21Z",
-      "isPrivate": false,
-      "primaryLanguage": "Python",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 52132,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
           }
         }
       ]
@@ -1913,13 +1913,13 @@
     142,
     170,
     265,
-    367,
+    368,
     460,
     463,
     545,
-    430,
-    401,
-    367,
+    429,
+    400,
+    366,
     297,
     281,
     269,
@@ -1932,18 +1932,17 @@
   "peakHour": 12,
   "hourBuckets": {
     "night (00\u201306)": 225,
-    "morning (06\u201312)": 1867,
-    "afternoon (12\u201318)": 2321,
+    "morning (06\u201312)": 1868,
+    "afternoon (12\u201318)": 2318,
     "evening (18\u201324)": 1580
   },
-  "additionsPct": 78.95300194287994,
-  "avgCommitSize": 448.65543133655933,
+  "additionsPct": 78.9548171428933,
+  "avgCommitSize": 448.2942747454515,
   "prActiveWeeks": 53,
-  "prThis4w": 71,
+  "prThis4w": 74,
   "prPrev4w": 82,
-  "prTrendPct": -13.414634146341465,
+  "prTrendPct": -9.75609756097561,
   "daily": {
-    "2025-12-30": 3,
     "2025-12-31": 4,
     "2026-01-01": 3,
     "2026-01-02": 1,
@@ -2307,23 +2306,24 @@
     "2026-12-26": 1,
     "2026-12-27": 2,
     "2026-12-28": 4,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2026-12-30": 1
   },
   "activeDaysPct": 99.45205479452055,
-  "commitTotal": 5993,
-  "commitMean": 16.41917808219178,
+  "commitTotal": 5991,
+  "commitMean": 16.413698630136988,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 16.509641873278238,
+  "commitActiveMean": 16.50413223140496,
   "commitMax": 138,
-  "currentStreak": 344,
-  "longestStreak": 344,
-  "additions": 2122882,
-  "deletions": 565910,
-  "prs": 694,
-  "mergedPrs": 652,
-  "prMergeRatio": 93.94812680115274,
-  "prWeeklyMean": 13.09433962264151,
+  "currentStreak": 345,
+  "longestStreak": 345,
+  "additions": 2120514,
+  "deletions": 565217,
+  "prs": 697,
+  "mergedPrs": 653,
+  "prMergeRatio": 93.68723098995696,
+  "prWeeklyMean": 13.150943396226415,
   "prWeeklyMedian": 9,
   "prWeeklyP95": 30.4,
   "prWeeklyMax": 76,
@@ -2538,7 +2538,7 @@
     ],
     [
       "2026-12-28",
-      4
+      7
     ]
   ],
   "topWeek": [
@@ -2566,7 +2566,7 @@
     ],
     [
       "pravah",
-      119
+      81
     ],
     [
       "hyprfolio",
@@ -2588,11 +2588,11 @@
     ],
     [
       "hyprfolio",
-      531
+      532
     ],
     [
       "pomo",
-      481
+      478
     ],
     [
       "hyprvox",
@@ -2874,12 +2874,12 @@
     "TypeScript": "#3178c6",
     "HTML": "#e34c26",
     "CSS": "#663399",
+    "Python": "#3572A5",
     "Astro": "#ff5a03",
     "JavaScript": "#f1e05a",
     "MDX": "#fcb32c",
     "Swift": "#F05138",
     "Java": "#b07219",
-    "Python": "#3572A5",
     "Dart": "#00B4AB",
     "Kotlin": "#A97BFF",
     "Rust": "#dea584",
@@ -2903,7 +2903,7 @@
     ],
     [
       "Linux / CLI",
-      1266
+      1267
     ],
     [
       "Web Apps",
@@ -2915,13 +2915,13 @@
     ],
     [
       "Mobile",
-      527
+      524
     ]
   ],
   "weekdayMean": [
     17.03846153846154,
-    13.773584905660377,
-    15.692307692307692,
+    13.98076923076923,
+    15.415094339622641,
     20.173076923076923,
     16.71153846153846,
     16.76923076923077,
@@ -2929,8 +2929,8 @@
   ],
   "weekdayActive": [
     51,
-    53,
     52,
+    53,
     51,
     52,
     52,
@@ -2985,20 +2985,20 @@
     ],
     [
       "2026-12-01",
-      262
+      263
     ]
   ],
-  "velocity30d": 301,
-  "velocityPrev30d": 308,
-  "velocityTrendPct": -2.272727272727273,
+  "velocity30d": 263,
+  "velocityPrev30d": 346,
+  "velocityTrendPct": -23.98843930635838,
   "momentum7d": 11,
   "momentumScore": 90,
   "shipping7d": 4,
   "shipping30d": 7,
-  "focusTop3Pct": 42.83330552311029,
-  "hhi": 0.10006604568336568,
-  "entropy": 4.186601313361312,
-  "entropyNormalized": 0.7579531734536588,
+  "focusTop3Pct": 42.814221331998,
+  "hhi": 0.10008232735237613,
+  "entropy": 4.186757846012019,
+  "entropyNormalized": 0.7579815125312236,
   "punchcard": [
     [
       27,
@@ -3040,9 +3040,9 @@
       47,
       62,
       62,
-      49,
-      41,
-      52,
+      48,
+      40,
+      51,
       25,
       30,
       36,
@@ -3062,7 +3062,7 @@
       18,
       40,
       39,
-      53,
+      54,
       77,
       64,
       37,
@@ -4542,9 +4542,8 @@
     }
   ],
   "contributions": {
-    "total": 8768,
+    "total": 8766,
     "daily": {
-      "2025-12-30": 8,
       "2025-12-31": 6,
       "2026-01-01": 5,
       "2026-01-02": 2,
@@ -4908,8 +4907,9 @@
       "2026-12-26": 2,
       "2026-12-27": 7,
       "2026-12-28": 10,
-      "2026-12-29": 10,
-      "2026-12-30": 0
+      "2026-12-29": 13,
+      "2026-12-30": 3,
+      "2026-12-31": 0
     }
   }
 }
