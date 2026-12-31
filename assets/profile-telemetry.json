@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "windowDays": 365,
   "repos": [
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-30T03:52:43Z",
+      "pushedAt": "2026-12-31T03:59:01Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -42,10 +42,81 @@
       ]
     },
     {
+      "name": "spotlight-omarchy",
+      "description": "Spotlight for Omarchy. Search apps, files, clipboard, books and browser pages from one box.",
+      "url": "https://github.com/Snehit70/spotlight-omarchy",
+      "pushedAt": "2026-12-30T14:24:37Z",
+      "isPrivate": false,
+      "primaryLanguage": "QML",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 38087,
+          "node": {
+            "name": "QML",
+            "color": "#44a51c"
+          }
+        },
+        {
+          "size": 15330,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 13014,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        }
+      ]
+    },
+    {
+      "name": "explainer-shorts",
+      "description": "Pipeline for illustrated build-up explainer shorts",
+      "url": "https://github.com/Snehit70/explainer-shorts",
+      "pushedAt": "2026-12-30T10:22:37Z",
+      "isPrivate": true,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 2406375,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 192241,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 32004,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 5169,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        }
+      ]
+    },
+    {
       "name": "Snehit70",
       "description": "My GitHub profile README",
       "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-29T07:35:13Z",
+      "pushedAt": "2026-12-30T07:02:13Z",
       "isPrivate": false,
       "primaryLanguage": "Python",
       "defaultBranch": "main",
@@ -228,45 +299,6 @@
           "node": {
             "name": "Python",
             "color": "#3572A5"
-          }
-        }
-      ]
-    },
-    {
-      "name": "explainer-shorts",
-      "description": "Pipeline for illustrated build-up explainer shorts",
-      "url": "https://github.com/Snehit70/explainer-shorts",
-      "pushedAt": "2026-12-27T02:06:29Z",
-      "isPrivate": true,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 2406375,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 192241,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        },
-        {
-          "size": 32004,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 5169,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
           }
         }
       ]
@@ -1892,8 +1924,8 @@
       ]
     }
   ],
-  "reposAnalyzed": 46,
-  "reposPublic": 34,
+  "reposAnalyzed": 47,
+  "reposPublic": 35,
   "reposPrivate": 21,
   "biggestDay": {
     "date": "2026-01-22",
@@ -1913,17 +1945,17 @@
     142,
     170,
     265,
-    368,
+    369,
     460,
-    463,
-    545,
+    462,
+    544,
     429,
     400,
     366,
     297,
     281,
-    269,
-    357,
+    268,
+    359,
     258,
     228,
     283,
@@ -1933,17 +1965,16 @@
   "hourBuckets": {
     "night (00\u201306)": 225,
     "morning (06\u201312)": 1868,
-    "afternoon (12\u201318)": 2318,
-    "evening (18\u201324)": 1580
+    "afternoon (12\u201318)": 2317,
+    "evening (18\u201324)": 1581
   },
-  "additionsPct": 78.9548171428933,
-  "avgCommitSize": 448.2942747454515,
+  "additionsPct": 78.96565096004484,
+  "avgCommitSize": 448.51644132865965,
   "prActiveWeeks": 53,
-  "prThis4w": 74,
+  "prThis4w": 80,
   "prPrev4w": 82,
-  "prTrendPct": -9.75609756097561,
+  "prTrendPct": -2.4390243902439024,
   "daily": {
-    "2025-12-31": 4,
     "2026-01-01": 3,
     "2026-01-02": 1,
     "2026-01-03": 4,
@@ -2307,7 +2338,8 @@
     "2026-12-27": 2,
     "2026-12-28": 4,
     "2026-12-29": 1,
-    "2026-12-30": 1
+    "2026-12-30": 4,
+    "2026-12-31": 1
   },
   "activeDaysPct": 99.45205479452055,
   "commitTotal": 5991,
@@ -2316,15 +2348,15 @@
   "commitP95": 50.0,
   "commitActiveMean": 16.50413223140496,
   "commitMax": 138,
-  "currentStreak": 345,
-  "longestStreak": 345,
-  "additions": 2120514,
-  "deletions": 565217,
-  "prs": 697,
+  "currentStreak": 346,
+  "longestStreak": 346,
+  "additions": 2121856,
+  "deletions": 565206,
+  "prs": 703,
   "mergedPrs": 653,
-  "prMergeRatio": 93.68723098995696,
-  "prWeeklyMean": 13.150943396226415,
-  "prWeeklyMedian": 9,
+  "prMergeRatio": 92.88762446657184,
+  "prWeeklyMean": 13.264150943396226,
+  "prWeeklyMedian": 10,
   "prWeeklyP95": 30.4,
   "prWeeklyMax": 76,
   "prRecent": [
@@ -2538,13 +2570,17 @@
     ],
     [
       "2026-12-28",
-      7
+      13
     ]
   ],
   "topWeek": [
     [
       "hyprfolio",
       7
+    ],
+    [
+      "spotlight-omarchy",
+      3
     ],
     [
       "blog",
@@ -2566,7 +2602,7 @@
     ],
     [
       "pravah",
-      81
+      58
     ],
     [
       "hyprfolio",
@@ -2588,7 +2624,7 @@
     ],
     [
       "hyprfolio",
-      532
+      533
     ],
     [
       "pomo",
@@ -2647,12 +2683,12 @@
       93
     ],
     [
-      "opencode_config",
-      92
-    ],
-    [
       "lazydev",
       90
+    ],
+    [
+      "opencode_config",
+      88
     ],
     [
       "saarthi",
@@ -2747,6 +2783,10 @@
       4
     ],
     [
+      "spotlight-omarchy",
+      3
+    ],
+    [
       "pravah-omarchy-plugin",
       3
     ],
@@ -2774,11 +2814,11 @@
     ],
     [
       "JavaScript",
-      2323626
+      2336640
     ],
     [
       "Python",
-      1397315
+      1412645
     ],
     [
       "Dart",
@@ -2810,7 +2850,7 @@
     ],
     [
       "QML",
-      370205
+      408292
     ],
     [
       "Go",
@@ -2874,9 +2914,11 @@
     "TypeScript": "#3178c6",
     "HTML": "#e34c26",
     "CSS": "#663399",
+    "QML": "#44a51c",
     "Python": "#3572A5",
-    "Astro": "#ff5a03",
     "JavaScript": "#f1e05a",
+    "Shell": "#89e051",
+    "Astro": "#ff5a03",
     "MDX": "#fcb32c",
     "Swift": "#F05138",
     "Java": "#b07219",
@@ -2884,8 +2926,6 @@
     "Kotlin": "#A97BFF",
     "Rust": "#dea584",
     "Rhai": "#FBA63B",
-    "Shell": "#89e051",
-    "QML": "#44a51c",
     "C++": "#f34b7d",
     "Lua": "#000080",
     "Go": "#00ADD8",
@@ -2903,7 +2943,7 @@
     ],
     [
       "Linux / CLI",
-      1267
+      1271
     ],
     [
       "Web Apps",
@@ -2911,7 +2951,7 @@
     ],
     [
       "Other",
-      900
+      896
     ],
     [
       "Mobile",
@@ -2921,8 +2961,8 @@
   "weekdayMean": [
     17.03846153846154,
     13.98076923076923,
-    15.415094339622641,
-    20.173076923076923,
+    15.692307692307692,
+    19.81132075471698,
     16.71153846153846,
     16.76923076923077,
     14.826923076923077
@@ -2930,8 +2970,8 @@
   "weekdayActive": [
     51,
     52,
-    53,
-    51,
+    52,
+    52,
     52,
     52,
     52
@@ -2985,20 +3025,20 @@
     ],
     [
       "2026-12-01",
-      263
+      267
     ]
   ],
-  "velocity30d": 263,
-  "velocityPrev30d": 346,
-  "velocityTrendPct": -23.98843930635838,
-  "momentum7d": 11,
+  "velocity30d": 243,
+  "velocityPrev30d": 369,
+  "velocityTrendPct": -34.146341463414636,
+  "momentum7d": 14,
   "momentumScore": 90,
-  "shipping7d": 4,
-  "shipping30d": 7,
-  "focusTop3Pct": 42.814221331998,
-  "hhi": 0.10008232735237613,
-  "entropy": 4.186757846012019,
-  "entropyNormalized": 0.7579815125312236,
+  "shipping7d": 5,
+  "shipping30d": 8,
+  "focusTop3Pct": 42.830913036221,
+  "hhi": 0.10009219025221747,
+  "entropy": 4.189509222655483,
+  "entropyNormalized": 0.7542429033951156,
   "punchcard": [
     [
       27,
@@ -3072,7 +3112,7 @@
       48,
       50,
       30,
-      43,
+      46,
       26,
       34,
       31,
@@ -3088,7 +3128,7 @@
       18,
       18,
       41,
-      71,
+      72,
       115,
       65,
       65,
@@ -4542,9 +4582,8 @@
     }
   ],
   "contributions": {
-    "total": 8766,
+    "total": 8771,
     "daily": {
-      "2025-12-31": 6,
       "2026-01-01": 5,
       "2026-01-02": 2,
       "2026-01-03": 5,
@@ -4908,8 +4947,9 @@
       "2026-12-27": 7,
       "2026-12-28": 10,
       "2026-12-29": 13,
-      "2026-12-30": 3,
-      "2026-12-31": 0
+      "2026-12-30": 13,
+      "2026-12-31": 1,
+      "2027-01-01": 0
     }
   }
 }
