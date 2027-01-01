@@ -1,12 +1,58 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "windowDays": 365,
   "repos": [
+    {
+      "name": "blog",
+      "description": "",
+      "url": "https://github.com/Snehit70/blog",
+      "pushedAt": "2027-01-01T04:16:15Z",
+      "isPrivate": true,
+      "primaryLanguage": "TypeScript",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 246772,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 125166,
+          "node": {
+            "name": "Astro",
+            "color": "#ff5a03"
+          }
+        },
+        {
+          "size": 92356,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 75533,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        },
+        {
+          "size": 16811,
+          "node": {
+            "name": "MDX",
+            "color": "#fcb32c"
+          }
+        }
+      ]
+    },
     {
       "name": "hyprfolio",
       "description": "This is my personal portfolio ",
       "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2026-12-31T03:59:01Z",
+      "pushedAt": "2027-01-01T04:14:41Z",
       "isPrivate": true,
       "primaryLanguage": "Vue",
       "defaultBranch": "main",
@@ -37,6 +83,42 @@
           "node": {
             "name": "CSS",
             "color": "#663399"
+          }
+        }
+      ]
+    },
+    {
+      "name": "offload",
+      "description": "Run builds and tests on GitHub Actions instead of the laptop",
+      "url": "https://github.com/Snehit70/offload",
+      "pushedAt": "2026-12-31T18:21:21Z",
+      "isPrivate": true,
+      "primaryLanguage": "Python",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 45184,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Snehit70",
+      "description": "My GitHub profile README",
+      "url": "https://github.com/Snehit70/Snehit70",
+      "pushedAt": "2026-12-31T07:06:07Z",
+      "isPrivate": false,
+      "primaryLanguage": "Python",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 52132,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
           }
         }
       ]
@@ -108,70 +190,6 @@
           "node": {
             "name": "Shell",
             "color": "#89e051"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Snehit70",
-      "description": "My GitHub profile README",
-      "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-30T07:02:13Z",
-      "isPrivate": false,
-      "primaryLanguage": "Python",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 52132,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        }
-      ]
-    },
-    {
-      "name": "blog",
-      "description": "",
-      "url": "https://github.com/Snehit70/blog",
-      "pushedAt": "2026-12-28T17:58:37Z",
-      "isPrivate": true,
-      "primaryLanguage": "TypeScript",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 246772,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 125166,
-          "node": {
-            "name": "Astro",
-            "color": "#ff5a03"
-          }
-        },
-        {
-          "size": 92356,
-          "node": {
-            "name": "CSS",
-            "color": "#663399"
-          }
-        },
-        {
-          "size": 73456,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        },
-        {
-          "size": 16811,
-          "node": {
-            "name": "MDX",
-            "color": "#fcb32c"
           }
         }
       ]
@@ -1924,9 +1942,9 @@
       ]
     }
   ],
-  "reposAnalyzed": 47,
+  "reposAnalyzed": 48,
   "reposPublic": 35,
-  "reposPrivate": 21,
+  "reposPrivate": 22,
   "biggestDay": {
     "date": "2026-01-22",
     "commits": 138
@@ -1936,7 +1954,7 @@
   "longestGap": 1,
   "meanGapDays": 1.0055248618784531,
   "hourDistribution": [
-    99,
+    100,
     71,
     11,
     8,
@@ -1945,9 +1963,9 @@
     142,
     170,
     265,
-    369,
+    370,
     460,
-    462,
+    461,
     544,
     429,
     400,
@@ -1957,25 +1975,24 @@
     268,
     359,
     258,
-    228,
+    226,
     283,
-    185
+    186
   ],
   "peakHour": 12,
   "hourBuckets": {
-    "night (00\u201306)": 225,
+    "night (00\u201306)": 226,
     "morning (06\u201312)": 1868,
     "afternoon (12\u201318)": 2317,
-    "evening (18\u201324)": 1581
+    "evening (18\u201324)": 1580
   },
-  "additionsPct": 78.96565096004484,
-  "avgCommitSize": 448.51644132865965,
+  "additionsPct": 78.97171138476216,
+  "avgCommitSize": 448.6210983141379,
   "prActiveWeeks": 53,
-  "prThis4w": 80,
+  "prThis4w": 94,
   "prPrev4w": 82,
-  "prTrendPct": -2.4390243902439024,
+  "prTrendPct": 14.634146341463413,
   "daily": {
-    "2026-01-01": 3,
     "2026-01-02": 1,
     "2026-01-03": 4,
     "2026-01-04": 10,
@@ -2339,7 +2356,8 @@
     "2026-12-28": 4,
     "2026-12-29": 1,
     "2026-12-30": 4,
-    "2026-12-31": 1
+    "2026-12-31": 2,
+    "2027-01-01": 2
   },
   "activeDaysPct": 99.45205479452055,
   "commitTotal": 5991,
@@ -2348,14 +2366,14 @@
   "commitP95": 50.0,
   "commitActiveMean": 16.50413223140496,
   "commitMax": 138,
-  "currentStreak": 346,
-  "longestStreak": 346,
-  "additions": 2121856,
-  "deletions": 565206,
-  "prs": 703,
-  "mergedPrs": 653,
-  "prMergeRatio": 92.88762446657184,
-  "prWeeklyMean": 13.264150943396226,
+  "currentStreak": 347,
+  "longestStreak": 347,
+  "additions": 2122514,
+  "deletions": 565175,
+  "prs": 717,
+  "mergedPrs": 661,
+  "prMergeRatio": 92.18967921896792,
+  "prWeeklyMean": 13.528301886792454,
   "prWeeklyMedian": 10,
   "prWeeklyP95": 30.4,
   "prWeeklyMax": 76,
@@ -2570,7 +2588,7 @@
     ],
     [
       "2026-12-28",
-      13
+      27
     ]
   ],
   "topWeek": [
@@ -2579,19 +2597,19 @@
       7
     ],
     [
+      "blog",
+      3
+    ],
+    [
       "spotlight-omarchy",
       3
     ],
     [
-      "blog",
-      2
-    ],
-    [
-      "little-ruckus",
+      "offload",
       1
     ],
     [
-      "vidyut",
+      "little-ruckus",
       1
     ]
   ],
@@ -2606,15 +2624,15 @@
     ],
     [
       "hyprfolio",
-      30
+      31
     ],
     [
       "blog",
-      7
+      8
     ],
     [
-      "pomo-wrapped-render",
-      4
+      "spotlight-omarchy",
+      3
     ]
   ],
   "topYear": [
@@ -2624,7 +2642,7 @@
     ],
     [
       "hyprfolio",
-      533
+      534
     ],
     [
       "pomo",
@@ -2648,7 +2666,7 @@
     ],
     [
       "blog",
-      162
+      163
     ],
     [
       "saksham",
@@ -2688,7 +2706,7 @@
     ],
     [
       "opencode_config",
-      88
+      85
     ],
     [
       "saarthi",
@@ -2795,6 +2813,10 @@
       3
     ],
     [
+      "offload",
+      1
+    ],
+    [
       "little-ruckus",
       1
     ],
@@ -2814,11 +2836,11 @@
     ],
     [
       "JavaScript",
-      2336640
+      2338717
     ],
     [
       "Python",
-      1412645
+      1457829
     ],
     [
       "Dart",
@@ -2910,16 +2932,16 @@
     ]
   ],
   "languageColors": {
-    "Vue": "#41b883",
     "TypeScript": "#3178c6",
-    "HTML": "#e34c26",
-    "CSS": "#663399",
-    "QML": "#44a51c",
-    "Python": "#3572A5",
-    "JavaScript": "#f1e05a",
-    "Shell": "#89e051",
     "Astro": "#ff5a03",
+    "CSS": "#663399",
+    "JavaScript": "#f1e05a",
     "MDX": "#fcb32c",
+    "Vue": "#41b883",
+    "HTML": "#e34c26",
+    "Python": "#3572A5",
+    "QML": "#44a51c",
+    "Shell": "#89e051",
     "Swift": "#F05138",
     "Java": "#b07219",
     "Dart": "#00B4AB",
@@ -2943,7 +2965,7 @@
     ],
     [
       "Linux / CLI",
-      1271
+      1272
     ],
     [
       "Web Apps",
@@ -2951,7 +2973,7 @@
     ],
     [
       "Other",
-      896
+      895
     ],
     [
       "Mobile",
@@ -2962,8 +2984,8 @@
     17.03846153846154,
     13.98076923076923,
     15.692307692307692,
-    19.81132075471698,
-    16.71153846153846,
+    20.153846153846153,
+    16.433962264150942,
     16.76923076923077,
     14.826923076923077
   ],
@@ -2971,18 +2993,14 @@
     51,
     52,
     52,
-    52,
-    52,
+    51,
+    53,
     52,
     52
   ],
   "bestWeekday": 3,
   "quietWeekday": 1,
   "monthly": [
-    [
-      "2026-01-01",
-      732
-    ],
     [
       "2026-02-01",
       632
@@ -3025,20 +3043,24 @@
     ],
     [
       "2026-12-01",
-      267
+      268
+    ],
+    [
+      "2027-01-01",
+      2
     ]
   ],
-  "velocity30d": 243,
-  "velocityPrev30d": 369,
-  "velocityTrendPct": -34.146341463414636,
-  "momentum7d": 14,
+  "velocity30d": 242,
+  "velocityPrev30d": 366,
+  "velocityTrendPct": -33.87978142076503,
+  "momentum7d": 16,
   "momentumScore": 90,
-  "shipping7d": 5,
+  "shipping7d": 6,
   "shipping30d": 8,
-  "focusTop3Pct": 42.830913036221,
-  "hhi": 0.10009219025221747,
-  "entropy": 4.189509222655483,
-  "entropyNormalized": 0.7542429033951156,
+  "focusTop3Pct": 42.847604740444,
+  "hhi": 0.10011654102753194,
+  "entropy": 4.1902340974519285,
+  "entropyNormalized": 0.7502707667080784,
   "punchcard": [
     [
       27,
@@ -3142,10 +3164,10 @@
       43,
       46,
       35,
-      35
+      36
     ],
     [
-      19,
+      20,
       14,
       1,
       1,
@@ -3154,7 +3176,7 @@
       17,
       21,
       59,
-      58,
+      59,
       70,
       86,
       76,
@@ -4582,9 +4604,8 @@
     }
   ],
   "contributions": {
-    "total": 8771,
+    "total": 8799,
     "daily": {
-      "2026-01-01": 5,
       "2026-01-02": 2,
       "2026-01-03": 5,
       "2026-01-04": 12,
@@ -4948,8 +4969,9 @@
       "2026-12-28": 10,
       "2026-12-29": 13,
       "2026-12-30": 13,
-      "2026-12-31": 1,
-      "2027-01-01": 0
+      "2026-12-31": 19,
+      "2027-01-01": 15,
+      "2027-01-02": 0
     }
   }
 }
