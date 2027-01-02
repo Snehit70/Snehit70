@@ -1,7 +1,138 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "windowDays": 365,
   "repos": [
+    {
+      "name": "pomo",
+      "description": "Local-first Android Pomodoro timer with phone-owned state and optional LAN desktop control",
+      "url": "https://github.com/Snehit70/pomo",
+      "pushedAt": "2027-01-02T03:57:08Z",
+      "isPrivate": false,
+      "primaryLanguage": "Kotlin",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 1036917,
+          "node": {
+            "name": "Kotlin",
+            "color": "#A97BFF"
+          }
+        },
+        {
+          "size": 296169,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        },
+        {
+          "size": 250146,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 110830,
+          "node": {
+            "name": "C++",
+            "color": "#f34b7d"
+          }
+        },
+        {
+          "size": 93108,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        },
+        {
+          "size": 31372,
+          "node": {
+            "name": "QML",
+            "color": "#44a51c"
+          }
+        },
+        {
+          "size": 15438,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        },
+        {
+          "size": 3306,
+          "node": {
+            "name": "Shell",
+            "color": "#89e051"
+          }
+        },
+        {
+          "size": 589,
+          "node": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          }
+        }
+      ]
+    },
+    {
+      "name": "hyprfolio",
+      "description": "This is my personal portfolio ",
+      "url": "https://github.com/Snehit70/hyprfolio",
+      "pushedAt": "2027-01-02T03:49:00Z",
+      "isPrivate": true,
+      "primaryLanguage": "Vue",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 202538,
+          "node": {
+            "name": "Vue",
+            "color": "#41b883"
+          }
+        },
+        {
+          "size": 150551,
+          "node": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          }
+        },
+        {
+          "size": 2865,
+          "node": {
+            "name": "HTML",
+            "color": "#e34c26"
+          }
+        },
+        {
+          "size": 835,
+          "node": {
+            "name": "CSS",
+            "color": "#663399"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Snehit70",
+      "description": "My GitHub profile README",
+      "url": "https://github.com/Snehit70/Snehit70",
+      "pushedAt": "2027-01-01T07:30:27Z",
+      "isPrivate": false,
+      "primaryLanguage": "Python",
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "size": 52132,
+          "node": {
+            "name": "Python",
+            "color": "#3572A5"
+          }
+        }
+      ]
+    },
     {
       "name": "blog",
       "description": "",
@@ -49,45 +180,6 @@
       ]
     },
     {
-      "name": "hyprfolio",
-      "description": "This is my personal portfolio ",
-      "url": "https://github.com/Snehit70/hyprfolio",
-      "pushedAt": "2027-01-01T04:14:41Z",
-      "isPrivate": true,
-      "primaryLanguage": "Vue",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 202538,
-          "node": {
-            "name": "Vue",
-            "color": "#41b883"
-          }
-        },
-        {
-          "size": 150551,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 2865,
-          "node": {
-            "name": "HTML",
-            "color": "#e34c26"
-          }
-        },
-        {
-          "size": 835,
-          "node": {
-            "name": "CSS",
-            "color": "#663399"
-          }
-        }
-      ]
-    },
-    {
       "name": "offload",
       "description": "Run builds and tests on GitHub Actions instead of the laptop",
       "url": "https://github.com/Snehit70/offload",
@@ -98,24 +190,6 @@
       "languages": [
         {
           "size": 45184,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Snehit70",
-      "description": "My GitHub profile README",
-      "url": "https://github.com/Snehit70/Snehit70",
-      "pushedAt": "2026-12-31T07:06:07Z",
-      "isPrivate": false,
-      "primaryLanguage": "Python",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 52132,
           "node": {
             "name": "Python",
             "color": "#3572A5"
@@ -491,80 +565,6 @@
         },
         {
           "size": 2926,
-          "node": {
-            "name": "JavaScript",
-            "color": "#f1e05a"
-          }
-        }
-      ]
-    },
-    {
-      "name": "pomo",
-      "description": "Local-first Android Pomodoro timer with phone-owned state and optional LAN desktop control",
-      "url": "https://github.com/Snehit70/pomo",
-      "pushedAt": "2026-12-01T15:54:53Z",
-      "isPrivate": false,
-      "primaryLanguage": "Kotlin",
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "size": 1036023,
-          "node": {
-            "name": "Kotlin",
-            "color": "#A97BFF"
-          }
-        },
-        {
-          "size": 251096,
-          "node": {
-            "name": "Python",
-            "color": "#3572A5"
-          }
-        },
-        {
-          "size": 250146,
-          "node": {
-            "name": "TypeScript",
-            "color": "#3178c6"
-          }
-        },
-        {
-          "size": 110830,
-          "node": {
-            "name": "C++",
-            "color": "#f34b7d"
-          }
-        },
-        {
-          "size": 93108,
-          "node": {
-            "name": "HTML",
-            "color": "#e34c26"
-          }
-        },
-        {
-          "size": 28845,
-          "node": {
-            "name": "QML",
-            "color": "#44a51c"
-          }
-        },
-        {
-          "size": 15438,
-          "node": {
-            "name": "CSS",
-            "color": "#663399"
-          }
-        },
-        {
-          "size": 3306,
-          "node": {
-            "name": "Shell",
-            "color": "#89e051"
-          }
-        },
-        {
-          "size": 589,
           "node": {
             "name": "JavaScript",
             "color": "#f1e05a"
@@ -1963,7 +1963,7 @@
     142,
     170,
     265,
-    370,
+    372,
     460,
     461,
     544,
@@ -1974,7 +1974,7 @@
     281,
     268,
     359,
-    258,
+    257,
     226,
     283,
     186
@@ -1982,18 +1982,17 @@
   "peakHour": 12,
   "hourBuckets": {
     "night (00\u201306)": 226,
-    "morning (06\u201312)": 1868,
+    "morning (06\u201312)": 1870,
     "afternoon (12\u201318)": 2317,
-    "evening (18\u201324)": 1580
+    "evening (18\u201324)": 1579
   },
-  "additionsPct": 78.97171138476216,
-  "avgCommitSize": 448.6210983141379,
+  "additionsPct": 78.94945397571892,
+  "avgCommitSize": 448.12032710280374,
   "prActiveWeeks": 53,
-  "prThis4w": 94,
+  "prThis4w": 96,
   "prPrev4w": 82,
-  "prTrendPct": 14.634146341463413,
+  "prTrendPct": 17.073170731707318,
   "daily": {
-    "2026-01-02": 1,
     "2026-01-03": 4,
     "2026-01-04": 10,
     "2026-01-05": 8,
@@ -2357,23 +2356,24 @@
     "2026-12-29": 1,
     "2026-12-30": 4,
     "2026-12-31": 2,
-    "2027-01-01": 2
+    "2027-01-01": 2,
+    "2027-01-02": 2
   },
   "activeDaysPct": 99.45205479452055,
-  "commitTotal": 5991,
-  "commitMean": 16.413698630136988,
+  "commitTotal": 5992,
+  "commitMean": 16.416438356164385,
   "commitMedian": 10,
   "commitP95": 50.0,
-  "commitActiveMean": 16.50413223140496,
+  "commitActiveMean": 16.506887052341597,
   "commitMax": 138,
-  "currentStreak": 347,
-  "longestStreak": 347,
-  "additions": 2122514,
-  "deletions": 565175,
-  "prs": 717,
-  "mergedPrs": 661,
-  "prMergeRatio": 92.18967921896792,
-  "prWeeklyMean": 13.528301886792454,
+  "currentStreak": 348,
+  "longestStreak": 348,
+  "additions": 2119901,
+  "deletions": 565236,
+  "prs": 719,
+  "mergedPrs": 663,
+  "prMergeRatio": 92.21140472878999,
+  "prWeeklyMean": 13.566037735849056,
   "prWeeklyMedian": 10,
   "prWeeklyP95": 30.4,
   "prWeeklyMax": 76,
@@ -2588,7 +2588,7 @@
     ],
     [
       "2026-12-28",
-      27
+      29
     ]
   ],
   "topWeek": [
@@ -2605,18 +2605,18 @@
       3
     ],
     [
-      "offload",
+      "pomo",
       1
     ],
     [
-      "little-ruckus",
+      "offload",
       1
     ]
   ],
   "topMonth": [
     [
       "explainer-shorts",
-      139
+      124
     ],
     [
       "pravah",
@@ -2646,7 +2646,7 @@
     ],
     [
       "pomo",
-      478
+      479
     ],
     [
       "hyprvox",
@@ -2840,7 +2840,7 @@
     ],
     [
       "Python",
-      1457829
+      1502902
     ],
     [
       "Dart",
@@ -2848,7 +2848,7 @@
     ],
     [
       "Kotlin",
-      1233008
+      1233902
     ],
     [
       "Vue",
@@ -2872,7 +2872,7 @@
     ],
     [
       "QML",
-      408292
+      410819
     ],
     [
       "Go",
@@ -2932,23 +2932,23 @@
     ]
   ],
   "languageColors": {
-    "TypeScript": "#3178c6",
-    "Astro": "#ff5a03",
-    "CSS": "#663399",
-    "JavaScript": "#f1e05a",
-    "MDX": "#fcb32c",
-    "Vue": "#41b883",
-    "HTML": "#e34c26",
+    "Kotlin": "#A97BFF",
     "Python": "#3572A5",
+    "TypeScript": "#3178c6",
+    "C++": "#f34b7d",
+    "HTML": "#e34c26",
     "QML": "#44a51c",
+    "CSS": "#663399",
     "Shell": "#89e051",
+    "JavaScript": "#f1e05a",
+    "Vue": "#41b883",
+    "Astro": "#ff5a03",
+    "MDX": "#fcb32c",
     "Swift": "#F05138",
     "Java": "#b07219",
     "Dart": "#00B4AB",
-    "Kotlin": "#A97BFF",
     "Rust": "#dea584",
     "Rhai": "#FBA63B",
-    "C++": "#f34b7d",
     "Lua": "#000080",
     "Go": "#00ADD8",
     "Makefile": "#427819",
@@ -2977,7 +2977,7 @@
     ],
     [
       "Mobile",
-      524
+      525
     ]
   ],
   "weekdayMean": [
@@ -2985,8 +2985,8 @@
     13.98076923076923,
     15.692307692307692,
     20.153846153846153,
-    16.433962264150942,
-    16.76923076923077,
+    16.73076923076923,
+    16.49056603773585,
     14.826923076923077
   ],
   "weekdayActive": [
@@ -2994,8 +2994,8 @@
     52,
     52,
     51,
-    53,
     52,
+    53,
     52
   ],
   "bestWeekday": 3,
@@ -3047,20 +3047,20 @@
     ],
     [
       "2027-01-01",
-      2
+      4
     ]
   ],
-  "velocity30d": 242,
-  "velocityPrev30d": 366,
-  "velocityTrendPct": -33.87978142076503,
-  "momentum7d": 16,
+  "velocity30d": 228,
+  "velocityPrev30d": 345,
+  "velocityTrendPct": -33.91304347826087,
+  "momentum7d": 17,
   "momentumScore": 90,
-  "shipping7d": 6,
-  "shipping30d": 8,
-  "focusTop3Pct": 42.847604740444,
-  "hhi": 0.10011654102753194,
-  "entropy": 4.1902340974519285,
-  "entropyNormalized": 0.7502707667080784,
+  "shipping7d": 7,
+  "shipping30d": 9,
+  "focusTop3Pct": 42.857142857142854,
+  "hhi": 0.10010978144423985,
+  "entropy": 4.190143325183448,
+  "entropyNormalized": 0.7502545137308259,
   "punchcard": [
     [
       27,
@@ -3187,7 +3187,7 @@
       26,
       40,
       52,
-      34,
+      33,
       16,
       40,
       11
@@ -3202,7 +3202,7 @@
       19,
       26,
       15,
-      23,
+      25,
       67,
       64,
       47,
@@ -3246,6 +3246,12 @@
     ]
   ],
   "releases": [
+    {
+      "repo": "pomo",
+      "tag": "v2.21.0",
+      "date": "2027-01-02",
+      "at": "2027-01-02T09:27:14+05:30"
+    },
     {
       "repo": "vidyut",
       "tag": "v1.20.1",
@@ -4604,10 +4610,8 @@
     }
   ],
   "contributions": {
-    "total": 8799,
+    "total": 8805,
     "daily": {
-      "2026-01-02": 2,
-      "2026-01-03": 5,
       "2026-01-04": 12,
       "2026-01-05": 9,
       "2026-01-06": 16,
@@ -4970,8 +4974,9 @@
       "2026-12-29": 13,
       "2026-12-30": 13,
       "2026-12-31": 19,
-      "2027-01-01": 15,
-      "2027-01-02": 0
+      "2027-01-01": 20,
+      "2027-01-02": 3,
+      "2027-01-03": 0
     }
   }
 }
